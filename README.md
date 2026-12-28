@@ -4,7 +4,7 @@ An end-to-end analysis of a messy basketball dataset: audited and cleaned in Exc
 
 ![Dashboard](screenshots/dashboard.png)
 
-**[View the live dashboard on Tableau Public](PASTE-YOUR-TABLEAU-LINK-HERE)**
+**[View the live dashboard on Tableau Public](https://public.tableau.com/views/HardwoodAnalytics/PacificHoopsLeaguePlayerPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 I built this as a self-directed practice project to work through the full analyst workflow on a single dataset: profiling data quality, cleaning it reproducibly, validating the result against a source of truth, and communicating the findings visually. The data is fictional and was generated for this project, so the league, teams and players are not real.
 
