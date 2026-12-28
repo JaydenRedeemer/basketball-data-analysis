@@ -1,0 +1,81 @@
+player_id,player_name,team_name,position,salary_usd,games,minutes,points,rebounds,assists,fga,fta
+100,Luca Nakamura,Long Beach Tide,PG,2290000,17,501,336,46,118,293,61
+101,Marcus Delgado,Long Beach Tide,SG,1631000,18,538,354,47,51,317,68
+102,Mateo Abbott,Long Beach Tide,SF,1851000,16,472,266,65,39,221,52
+103,Rashad Tran,Long Beach Tide,PF,2636000,17,507,326,106,44,267,65
+104,Dominic Sutton,Long Beach Tide,C,2768000,16,480,298,147,29,222,81
+105,Gideon Okonkwo,Long Beach Tide,PG,924000,17,249,108,29,48,123,28
+106,Andre Beaumont,Long Beach Tide,SF,1261000,16,244,147,36,17,132,27
+107,Hector Dawson,Long Beach Tide,C,986000,15,190,90,62,8,71,21
+108,Kendrick Merritt,Torrance Forge,PG,1439000,15,451,282,49,103,241,55
+109,Mateo Navarro,Torrance Forge,SG,1529000,18,512,322,63,45,275,55
+110,Lamar Merritt,Torrance Forge,SF,,16,486,347,78,34,270,61
+111,Hector Ellison,Torrance Forge,PF,2431000,18,527,362,112,48,269,79
+112,Nolan Banks,Torrance Forge,C,1720000,18,547,307,145,35,220,57
+113,Luca Delgado,Torrance Forge,PG,1108000,17,242,122,21,42,118,24
+114,Marcus Dawson,Torrance Forge,SF,1457000,17,255,125,39,15,112,30
+115,Mateo Ruiz,Torrance Forge,C,788000,18,240,107,83,12,79,19
+116,Hector Pruitt,Anaheim Blaze,PG,1980000,18,541,324,43,127,276,54
+117,Darius Tran,Anaheim Blaze,SG,1362000,17,498,302,50,65,270,59
+118,Dominic Pryor,Anaheim Blaze,SF,1245000,18,546,367,80,52,282,86
+119,Devin Navarro,Anaheim Blaze,PF,2443000,18,558,369,119,42,300,81
+120,Luca Fontaine,Anaheim Blaze,C,2114000,17,524,310,126,26,216,69
+121,Silas Beaumont,Anaheim Blaze,PG,1132000,18,247,128,18,64,130,23
+122,Isaiah Vance,Anaheim Blaze,SF,1210000,16,216,113,30,20,99,23
+123,Elijah Sutton,Anaheim Blaze,C,1312000,18,275,162,67,13,111,52
+124,Omar Banks,Irvine Comets,PG,1715000,17,496,322,44,100,274,64
+125,Darius Lowry,Irvine Comets,SG,3058000,17,525,380,46,62,323,81
+126,Darius Abbott,Irvine Comets,SF,2183000,16,491,363,79,42,283,65
+127,Andre Pruitt,Irvine Comets,PF,1702000,15,446,256,99,29,212,55
+128,Isaiah Delgado,Irvine Comets,C,2135000,16,504,309,128,22,210,72
+129,Xavier Rowe,Irvine Comets,PG,1988000,17,237,147,15,48,133,22
+130,Lamar Kimura,Irvine Comets,SF,1670000,18,246,152,37,19,138,25
+131,Elijah Nakamura,Irvine Comets,C,824000,17,231,125,71,15,99,34
+132,Xavier Pryor,Pasadena Pines,PG,2422000,17,515,326,41,92,304,64
+133,Kendrick Tran,Pasadena Pines,SG,1279000,18,521,344,51,48,293,76
+134,Luca Banks,Pasadena Pines,SF,1568000,17,484,267,68,47,223,61
+135,Lamar Okoro,Pasadena Pines,PF,2061000,17,528,302,101,36,248,59
+136,Corey Hale,Pasadena Pines,C,1962000,15,468,293,150,36,211,66
+137,Malik Okoro,Pasadena Pines,PG,1319000,18,264,180,32,56,143,30
+138,Brandon Ibarra,Pasadena Pines,SF,1128000,17,243,181,43,18,124,36
+139,Trevor Hale,Pasadena Pines,C,1561000,17,222,130,52,9,80,24
+140,Mateo Delgado,Oxnard Orbit,PG,2757000,17,502,364,40,116,312,61
+141,Lamar Fontaine,Oxnard Orbit,SG,1348000,15,463,223,46,52,224,40
+142,Caleb Mercer,Oxnard Orbit,SF,3119000,16,483,335,76,46,260,63
+143,Reggie Pruitt,Oxnard Orbit,PF,1873000,17,488,286,73,33,208,60
+144,Brandon Rowe,Oxnard Orbit,C,1487000,16,486,273,137,31,188,56
+145,Xavier Okoro,Oxnard Orbit,PG,1056000,18,254,160,24,47,142,36
+146,Malik Fontaine,Oxnard Orbit,SF,1820000,17,257,181,43,27,151,42
+147,Nolan Hale,Oxnard Orbit,C,936000,15,244,104,73,17,84,24
+148,Dominic Rowe,Fullerton Flames,PG,2131000,18,549,352,49,128,284,75
+149,Gideon Castillo,Fullerton Flames,SG,2189000,18,535,366,49,59,299,66
+150,Marcus Nakamura,Fullerton Flames,SF,1360000,18,541,322,87,48,254,75
+151,Hector Lowry,Fullerton Flames,PF,2427000,18,543,300,90,37,253,63
+152,Silas Whitaker,Fullerton Flames,C,1395000,17,528,280,138,26,195,65
+153,Mateo Brooks,Fullerton Flames,PG,1133000,17,241,140,22,53,131,26
+154,Rashad Ruiz,Fullerton Flames,SF,1320000,18,239,128,39,22,119,29
+155,Noah Merritt,Fullerton Flames,C,917000,17,210,116,51,9,83,21
+156,Caleb Ibarra,Chino Chill,PG,1846000,18,531,318,42,128,290,71
+157,Reggie Nakamura,Chino Chill,SG,2232000,16,483,374,47,59,304,69
+158,Everett Brooks,Chino Chill,SF,3069000,15,454,302,55,57,247,57
+159,Mateo Pruitt,Chino Chill,PF,2051000,18,528,293,113,41,247,69
+160,Devin Pruitt,Chino Chill,C,2524000,17,519,289,117,31,218,61
+161,Caleb Hale,Chino Chill,PG,1429000,18,268,157,25,67,145,30
+162,Dominic Okonkwo,Chino Chill,SF,1118000,17,225,111,34,24,96,22
+163,Hector Abbott,Chino Chill,C,1333000,18,286,149,83,17,88,34
+164,Noah Whitaker,Brea Bolts,PG,1201000,18,560,304,50,105,273,42
+165,Elijah Banks,Brea Bolts,SG,2830000,16,493,381,47,54,318,66
+166,Silas Ellison,Brea Bolts,SF,982000,16,474,244,92,47,222,48
+167,Devin Rowe,Brea Bolts,PF,1693000,18,566,354,121,38,272,83
+168,Tyrell Rowe,Brea Bolts,C,1968000,18,543,269,139,50,234,60
+169,Jalen Delgado,Brea Bolts,PG,645000,16,208,124,26,37,124,25
+170,Gideon Vance,Brea Bolts,SF,1167000,17,235,167,37,27,125,25
+171,Corey Fontaine,Brea Bolts,C,970000,16,237,148,56,16,100,31
+172,Everett Fontaine,Corona Crown,PG,1455000,18,531,270,48,112,269,63
+173,Corey Sutton,Corona Crown,SG,2068000,18,548,387,61,50,316,73
+174,Darius Delgado,Corona Crown,SF,3376000,18,552,414,93,40,339,80
+175,Trevor Rowe,Corona Crown,PF,3602000,16,478,310,86,31,236,55
+176,Silas Fontaine,Corona Crown,C,1850000,14,427,246,109,34,162,48
+177,Jamal Ibarra,Corona Crown,PG,2231000,18,238,150,18,62,155,33
+178,Malik Lowry,Corona Crown,SF,793000,17,234,100,38,26,84,33
+179,Silas Okonkwo,Corona Crown,C,1164000,17,233,145,57,18,106,32

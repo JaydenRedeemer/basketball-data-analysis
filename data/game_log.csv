@@ -1,0 +1,1359 @@
+game_date,player_name,team_name,opponent,result,minutes,points,rebounds,assists,fga,fta
+2026-01-06,Andre Beaumont,Long Beach Tide,Corona Crown,W,16,13,3,2,12,1
+2026-01-06,Andre Pruitt,Irvine Comets,Fullerton Flames,L,29,10,7,1,16,2
+2026-01-06,Brandon Ibarra,Pasadena Pines,Oxnard Orbit,L,18,11,0,0,12,1
+2026-01-06,Brandon Rowe,Oxnard Orbit,Pasadena Pines,W,35,12,6,4,11,1
+2026-01-06,Caleb Hale,Chino Chill,Anaheim Blaze,L,12,9,0,3,12,1
+2026-01-06,Caleb Ibarra,Chino Chill,Anaheim Blaze,L,23,7,1,2,10,5
+2026-01-06,Caleb Mercer,Oxnard Orbit,Pasadena Pines,W,22,8,4,0,11,1
+2026-01-06,Corey Fontaine,Brea Bolts,Torrance Forge,L,17,6,3,2,7,4
+2026-01-06,Corey Sutton,Corona Crown,Long Beach Tide,L,29,27,2,3,18,4
+2026-01-06,Darius Abbott,Irvine Comets,Fullerton Flames,L,26,20,3,2,14,3
+2026-01-06,Darius Delgado,Corona Crown,Long Beach Tide,L,31,22,6,2,18,6
+2026-01-06,Darius Tran,Anaheim Blaze,Chino Chill,W,32,12,1,5,14,3
+2026-01-06,Devin Navarro,Anaheim Blaze,Chino Chill,W,35,36,5,1,22,9
+2026-01-06,Devin Pruitt,Chino Chill,Anaheim Blaze,L,34,29,9,1,18,7
+2026-01-06,Devin Rowe,Brea Bolts,Torrance Forge,L,30,29,7,1,19,5
+2026-01-06,Dominic Okonkwo,Chino Chill,Anaheim Blaze,L,12,7,0,1,8,4
+2026-01-06,Dominic Pryor,Anaheim Blaze,Chino Chill,W,29,15,5,2,12,2
+2026-01-06,Dominic Rowe,Fullerton Flames,Irvine Comets,W,26,14,1,3,12,3
+2026-01-06,Dominic Sutton,Long Beach Tide,Corona Crown,W,24,26,10,2,21,6
+2026-01-06,Elijah Banks,Brea Bolts,Torrance Forge,L,30,28,0,4,17,5
+2026-01-06,Elijah Nakamura,Irvine Comets,Fullerton Flames,L,12,6,1,0,5,1
+2026-01-06,Elijah Sutton,Anaheim Blaze,Chino Chill,W,13,14,4,0,6,3
+2026-01-06,Everett Brooks,Chino Chill,Anaheim Blaze,L,31,17,8,4,12,4
+2026-01-06,Everett Fontaine,Corona Crown,Long Beach Tide,L,27,11,3,5,13,2
+2026-01-06,Gideon Castillo,Fullerton Flames,Irvine Comets,W,35,33,6,5,22,7
+2026-01-06,Gideon Okonkwo,Long Beach Tide,Corona Crown,W,16,4,0,2,6,2
+2026-01-06,Gideon Vance,Brea Bolts,Torrance Forge,L,11,7,2,0,8,1
+2026-01-06,Hector Abbott,Chino Chill,Anaheim Blaze,L,16,7,6,2,6,1
+2026-01-06,Hector Dawson,Long Beach Tide,Corona Crown,W,9,4,1,0,2,1
+2026-01-06,Hector Ellison,Torrance Forge,Brea Bolts,W,32,18,6,1,18,1
+2026-01-06,Hector Lowry,Fullerton Flames,Irvine Comets,W,31,8,3,4,6,4
+2026-01-06,Hector Pruitt,Anaheim Blaze,Chino Chill,W,31,19,0,6,13,3
+2026-01-06,Isaiah Delgado,Irvine Comets,Fullerton Flames,L,37,29,10,2,16,9
+2026-01-06,Isaiah Vance,Anaheim Blaze,Chino Chill,W,14,11,2,0,10,2
+2026-01-06,Jamal Ibarra,Corona Crown,Long Beach Tide,L,17,11,2,3,12,3
+2026-01-06,Kendrick Merritt,Torrance Forge,Brea Bolts,W,31,17,4,8,13,7
+2026-01-06,Kendrick Tran,Pasadena Pines,Oxnard Orbit,L,31,17,2,3,12,4
+2026-01-06,Lamar Fontaine,Oxnard Orbit,Pasadena Pines,W,25,19,0,6,18,6
+2026-01-06,Lamar Kimura,Irvine Comets,Fullerton Flames,L,13,4,0,2,7,0
+2026-01-06,Lamar Merritt,Torrance Forge,Brea Bolts,W,32,27,7,5,13,6
+2026-01-06,Lamar Okoro,Pasadena Pines,Oxnard Orbit,L,28,9,8,1,7,1
+2026-01-06,Luca Banks,Pasadena Pines,Oxnard Orbit,L,32,19,4,6,18,4
+2026-01-06,Luca Delgado,Torrance Forge,Brea Bolts,W,14,10,0,2,6,3
+2026-01-06,Luca Fontaine,Anaheim Blaze,Chino Chill,W,34,30,6,2,18,8
+2026-01-06,Luca Nakamura,Long Beach Tide,Corona Crown,W,34,30,2,8,22,3
+2026-01-06,Malik Fontaine,Oxnard Orbit,Pasadena Pines,W,20,6,1,1,9,4
+2026-01-06,Malik Lowry,Corona Crown,Long Beach Tide,L,4,0,0,0,0,0
+2026-01-06,Malik Okoro,Pasadena Pines,Oxnard Orbit,L,19,11,2,4,8,0
+2026-01-06,Marcus Dawson,Torrance Forge,Brea Bolts,W,19,14,2,0,7,6
+2026-01-06,Marcus Delgado,Long Beach Tide,Corona Crown,W,32,22,2,1,18,5
+2026-01-06,Marcus Nakamura,Fullerton Flames,Irvine Comets,W,31,14,0,2,14,7
+2026-01-06,Mateo Abbott,Long Beach Tide,Corona Crown,W,31,19,3,3,16,3
+2026-01-06,Mateo Brooks,Fullerton Flames,Irvine Comets,W,16,10,2,6,12,5
+2026-01-06,Mateo Delgado,Oxnard Orbit,Pasadena Pines,W,32,21,2,7,18,6
+2026-01-06,Mateo Navarro,Torrance Forge,Brea Bolts,W,34,18,7,3,12,1
+2026-01-06,Mateo Pruitt,Chino Chill,Anaheim Blaze,L,30,9,6,3,11,1
+2026-01-06,Mateo Ruiz,Torrance Forge,Brea Bolts,W,12,0,7,0,1,0
+2026-01-06,Noah Merritt,Fullerton Flames,Irvine Comets,W,10,7,4,0,5,1
+2026-01-06,Noah Whitaker,Brea Bolts,Torrance Forge,L,28,8,2,5,7,1
+2026-01-06,Nolan Banks,Torrance Forge,Brea Bolts,W,30,20,11,3,15,7
+2026-01-06,Nolan Hale,Oxnard Orbit,Pasadena Pines,W,19,11,9,1,10,3
+2026-01-06,Omar Banks,Irvine Comets,Fullerton Flames,L,30,26,0,7,19,4
+2026-01-06,Rashad Ruiz,Fullerton Flames,Irvine Comets,W,12,4,0,2,5,1
+2026-01-06,Reggie Pruitt,Oxnard Orbit,Pasadena Pines,W,33,18,3,0,14,2
+2026-01-06,Silas Beaumont,Anaheim Blaze,Chino Chill,W,21,9,3,8,12,1
+2026-01-06,Silas Ellison,Brea Bolts,Torrance Forge,L,29,24,2,0,15,2
+2026-01-06,Silas Okonkwo,Corona Crown,Long Beach Tide,L,15,14,6,1,7,2
+2026-01-06,Silas Whitaker,Fullerton Flames,Irvine Comets,W,29,12,7,2,11,3
+2026-01-06,Trevor Hale,Pasadena Pines,Oxnard Orbit,L,18,13,7,0,7,4
+2026-01-06,Tyrell Rowe,Brea Bolts,Torrance Forge,L,31,12,5,2,9,1
+2026-01-06,Xavier Okoro,Oxnard Orbit,Pasadena Pines,W,17,17,1,3,9,2
+2026-01-06,Xavier Pryor,Pasadena Pines,Oxnard Orbit,L,28,17,4,7,18,3
+2026-01-06,Xavier Rowe,Irvine Comets,Fullerton Flames,L,14,6,3,2,9,3
+2026-01-09,Andre Beaumont,Long Beach Tide,Brea Bolts,W,16,6,3,0,10,0
+2026-01-09,Andre Pruitt,Irvine Comets,Pasadena Pines,W,29,20,10,4,13,3
+2026-01-09,Brandon Rowe,Oxnard Orbit,Anaheim Blaze,L,27,12,10,1,10,4
+2026-01-09,Caleb Hale,Chino Chill,Corona Crown,L,8,7,0,0,8,0
+2026-01-09,Caleb Ibarra,Chino Chill,Corona Crown,L,26,16,6,4,9,3
+2026-01-09,Caleb Mercer,Oxnard Orbit,Anaheim Blaze,L,28,22,3,4,18,5
+2026-01-09,Corey Hale,Pasadena Pines,Irvine Comets,L,35,20,9,3,13,3
+2026-01-09,Corey Sutton,Corona Crown,Chino Chill,W,28,28,5,3,24,7
+2026-01-09,Darius Abbott,Irvine Comets,Pasadena Pines,W,32,19,6,2,20,7
+2026-01-09,Darius Delgado,Corona Crown,Chino Chill,W,33,24,5,2,19,5
+2026-01-09,Darius Lowry,Irvine Comets,Pasadena Pines,W,27,35,2,4,20,3
+2026-01-09,Darius Tran,Anaheim Blaze,Oxnard Orbit,W,31,23,2,2,15,6
+2026-01-09,Devin Navarro,Anaheim Blaze,Oxnard Orbit,W,28,20,13,3,14,5
+2026-01-09,Devin Pruitt,Chino Chill,Corona Crown,L,25,13,7,0,11,5
+2026-01-09,Devin Rowe,Brea Bolts,Long Beach Tide,L,34,25,7,6,19,7
+2026-01-09,Dominic Okonkwo,Chino Chill,Corona Crown,L,7,0,0,1,3,0
+2026-01-09,Dominic Pryor,Anaheim Blaze,Oxnard Orbit,W,25,16,7,0,18,5
+2026-01-09,Dominic Rowe,Fullerton Flames,Torrance Forge,W,30,34,3,9,21,7
+2026-01-09,Dominic Sutton,Long Beach Tide,Brea Bolts,W,28,20,12,1,12,3
+2026-01-09,Elijah Banks,Brea Bolts,Long Beach Tide,L,33,34,3,3,23,7
+2026-01-09,Elijah Nakamura,Irvine Comets,Pasadena Pines,W,10,2,5,1,2,2
+2026-01-09,Elijah Sutton,Anaheim Blaze,Oxnard Orbit,W,18,11,3,1,8,8
+2026-01-09,Everett Brooks,Chino Chill,Corona Crown,L,27,19,5,5,12,4
+2026-01-09,Everett Fontaine,Corona Crown,Chino Chill,W,34,21,2,11,21,6
+2026-01-09,Gideon Castillo,Fullerton Flames,Torrance Forge,W,35,22,8,4,12,1
+2026-01-09,Gideon Okonkwo,Long Beach Tide,Brea Bolts,W,19,9,3,2,9,1
+2026-01-09,Gideon Vance,Brea Bolts,Long Beach Tide,L,16,15,7,1,11,0
+2026-01-09,Hector Abbott,Chino Chill,Corona Crown,L,22,7,5,0,5,1
+2026-01-09,Hector Dawson,Long Beach Tide,Brea Bolts,W,11,10,5,0,5,2
+2026-01-09,Hector Ellison,Torrance Forge,Fullerton Flames,L,37,23,8,8,18,7
+2026-01-09,Hector Lowry,Fullerton Flames,Torrance Forge,W,29,19,5,1,13,3
+2026-01-09,Hector Pruitt,Anaheim Blaze,Oxnard Orbit,W,30,20,2,4,19,3
+2026-01-09,Isaiah Delgado,Irvine Comets,Pasadena Pines,W,31,20,9,0,15,5
+2026-01-09,Isaiah Vance,Anaheim Blaze,Oxnard Orbit,W,12,10,5,2,8,4
+2026-01-09,Jalen Delgado,Brea Bolts,Long Beach Tide,L,11,4,,2,5,0
+2026-01-09,Jamal Ibarra,Corona Crown,Chino Chill,W,20,7,1,4,12,2
+2026-01-09,Kendrick Merritt,Torrance Forge,Fullerton Flames,L,30,17,6,7,14,3
+2026-01-09,Kendrick Tran,Pasadena Pines,Irvine Comets,L,33,38,3,1,26,8
+2026-01-09,Lamar Kimura,Irvine Comets,Pasadena Pines,W,13,12,1,1,7,0
+2026-01-09,Lamar Merritt,Torrance Forge,Fullerton Flames,L,38,30,7,3,21,4
+2026-01-09,Lamar Okoro,Pasadena Pines,Irvine Comets,L,34,21,6,4,15,2
+2026-01-09,Luca Delgado,Torrance Forge,Fullerton Flames,L,8,2,0,1,4,0
+2026-01-09,Luca Fontaine,Anaheim Blaze,Oxnard Orbit,W,27,23,8,1,13,6
+2026-01-09,Luca Nakamura,Long Beach Tide,Brea Bolts,W,28,24,3,3,21,6
+2026-01-09,Malik Fontaine,Oxnard Orbit,Anaheim Blaze,L,13,9,2,3,4,3
+2026-01-09,Malik Lowry,Corona Crown,Chino Chill,W,16,11,0,0,8,2
+2026-01-09,Malik Okoro,Pasadena Pines,Irvine Comets,L,17,18,3,3,12,1
+2026-01-09,Marcus Dawson,Torrance Forge,Fullerton Flames,L,12,9,2,1,5,1
+2026-01-09,Marcus Delgado,Long Beach Tide,Brea Bolts,W,24,24,3,1,19,5
+2026-01-09,Marcus Nakamura,Fullerton Flames,Torrance Forge,W,25,10,4,0,9,1
+2026-01-09,Mateo Abbott,Long Beach Tide,Brea Bolts,W,37,29,4,5,17,8
+2026-01-09,Mateo Brooks,Fullerton Flames,Torrance Forge,W,14,9,1,5,10,3
+2026-01-09,Mateo Delgado,Oxnard Orbit,Anaheim Blaze,L,31,14,3,4,16,2
+2026-01-09,Mateo Navarro,Torrance Forge,Fullerton Flames,L,30,13,2,2,15,2
+2026-01-09,Mateo Pruitt,Chino Chill,Corona Crown,L,28,26,5,0,22,3
+2026-01-09,Mateo Ruiz,Torrance Forge,Fullerton Flames,L,8,2,3,1,2,1
+2026-01-09,Noah Merritt,Fullerton Flames,Torrance Forge,W,18,10,5,0,6,2
+2026-01-09,Noah Whitaker,Brea Bolts,Long Beach Tide,L,28,13,2,6,8,2
+2026-01-09,Nolan Banks,Torrance Forge,Fullerton Flames,L,28,14,8,4,16,8
+2026-01-09,Nolan Hale,Oxnard Orbit,Anaheim Blaze,L,15,5,5,1,6,1
+2026-01-09,Omar Banks,Irvine Comets,Pasadena Pines,W,29,12,3,8,15,4
+2026-01-09,Rashad Ruiz,Fullerton Flames,Torrance Forge,W,20,14,2,1,15,5
+2026-01-09,Rashad Tran,Long Beach Tide,Brea Bolts,W,37,22,10,1,17,8
+2026-01-09,Reggie Nakamura,Chino Chill,Corona Crown,L,28,42,2,1,30,9
+2026-01-09,Silas Beaumont,Anaheim Blaze,Oxnard Orbit,W,14,8,0,3,4,1
+2026-01-09,Silas Ellison,Brea Bolts,Long Beach Tide,L,32,23,5,3,17,5
+2026-01-09,Silas Fontaine,Corona Crown,Chino Chill,W,34,15,9,6,12,2
+2026-01-09,Silas Okonkwo,Corona Crown,Chino Chill,W,21,19,7,3,13,8
+2026-01-09,Silas Whitaker,Fullerton Flames,Torrance Forge,W,30,21,7,1,15,3
+2026-01-09,Trevor Hale,Pasadena Pines,Irvine Comets,L,9,5,1,0,3,1
+2026-01-09,Trevor Rowe,Corona Crown,Chino Chill,W,27,36,7,1,26,8
+2026-01-09,Tyrell Rowe,Brea Bolts,Long Beach Tide,L,26,15,2,4,13,3
+2026-01-09,Xavier Okoro,Oxnard Orbit,Anaheim Blaze,L,16,6,2,4,8,0
+2026-01-09,Xavier Pryor,Pasadena Pines,Irvine Comets,L,32,15,5,4,16,3
+2026-01-09,Xavier Rowe,Irvine Comets,Pasadena Pines,W,15,10,2,5,7,1
+2026-01-12,Andre Beaumont,Long Beach Tide,Chino Chill,L,18,16,3,3,8,0
+2026-01-12,Brandon Ibarra,Pasadena Pines,Torrance Forge,W,17,10,3,0,11,2
+2026-01-12,Brandon Rowe,Oxnard Orbit,Corona Crown,W,32,12,9,3,12,3
+2026-01-12,Caleb Hale,Chino Chill,Long Beach Tide,W,14,13,0,4,10,1
+2026-01-12,Caleb Ibarra,Chino Chill,Long Beach Tide,W,29,34,4,11,22,3
+2026-01-12,Caleb Mercer,Oxnard Orbit,Corona Crown,W,24,13,5,2,8,3
+2026-01-12,Corey Fontaine,Brea Bolts,Fullerton Flames,W,21,10,5,3,8,4
+2026-01-12,Corey Hale,Pasadena Pines,Torrance Forge,W,28,27,8,1,19,6
+2026-01-12,Corey Sutton,Corona Crown,Oxnard Orbit,L,29,19,4,1,13,3
+2026-01-12,Darius Abbott,Irvine Comets,Anaheim Blaze,L,31,21,5,1,12,2
+2026-01-12,Darius Delgado,Corona Crown,Oxnard Orbit,L,30,16,8,6,18,4
+2026-01-12,Darius Lowry,Irvine Comets,Anaheim Blaze,L,27,30,4,4,19,6
+2026-01-12,Darius Tran,Anaheim Blaze,Irvine Comets,W,28,18,3,1,15,4
+2026-01-12,Devin Navarro,Anaheim Blaze,Irvine Comets,W,27,38,8,6,21,2
+2026-01-12,Devin Pruitt,Chino Chill,Long Beach Tide,W,35,16,11,3,17,2
+2026-01-12,Devin Rowe,Brea Bolts,Fullerton Flames,W,30,7,4,4,7,1
+2026-01-12,Dominic Okonkwo,Chino Chill,Long Beach Tide,W,5,3,2,1,1,1
+2026-01-12,Dominic Pryor,Anaheim Blaze,Irvine Comets,W,32,31,3,3,17,8
+2026-01-12,Dominic Rowe,Fullerton Flames,Brea Bolts,L,31,12,5,9,14,2
+2026-01-12,Elijah Banks,Brea Bolts,Fullerton Flames,W,32,19,1,1,16,1
+2026-01-12,Elijah Nakamura,Irvine Comets,Anaheim Blaze,L,5,5,2,0,3,1
+2026-01-12,Elijah Sutton,Anaheim Blaze,Irvine Comets,W,11,6,4,1,6,3
+2026-01-12,Everett Brooks,Chino Chill,Long Beach Tide,W,31,20,9,5,17,7
+2026-01-12,Everett Fontaine,Corona Crown,Oxnard Orbit,L,24,11,1,4,13,4
+2026-01-12,Gideon Castillo,Fullerton Flames,Brea Bolts,L,27,4,4,2,11,1
+2026-01-12,Gideon Okonkwo,Long Beach Tide,Chino Chill,L,15,2,2,5,8,1
+2026-01-12,Gideon Vance,Brea Bolts,Fullerton Flames,W,9,10,1,3,8,3
+2026-01-12,Hector Abbott,Chino Chill,Long Beach Tide,W,9,9,4,0,6,1
+2026-01-12,Hector Dawson,Long Beach Tide,Chino Chill,L,16,6,5,0,4,1
+2026-01-12,Hector Ellison,Torrance Forge,Pasadena Pines,L,22,16,,3,13,4
+2026-01-12,Hector Lowry,Fullerton Flames,Brea Bolts,L,29,14,5,1,12,4
+2026-01-12,Hector Pruitt,Anaheim Blaze,Irvine Comets,W,27,16,0,2,13,1
+2026-01-12,Isaiah Delgado,Irvine Comets,Anaheim Blaze,L,31,13,4,1,11,3
+2026-01-12,Isaiah Vance,Anaheim Blaze,Irvine Comets,W,16,7,3,0,8,1
+2026-01-12,Jalen Delgado,Brea Bolts,Fullerton Flames,W,16,14,2,3,8,1
+2026-01-12,Jamal Ibarra,Corona Crown,Oxnard Orbit,L,10,6,0,8,4,0
+2026-01-12,Kendrick Merritt,Torrance Forge,Pasadena Pines,L,29,24,4,6,14,2
+2026-01-12,Kendrick Tran,Pasadena Pines,Torrance Forge,W,27,22,3,5,19,7
+2026-01-12,Lamar Fontaine,Oxnard Orbit,Corona Crown,W,26,13,5,6,17,4
+2026-01-12,Lamar Kimura,Irvine Comets,Anaheim Blaze,L,19,15,2,0,11,5
+2026-01-12,Lamar Merritt,Torrance Forge,Pasadena Pines,L,25,14,3,1,12,2
+2026-01-12,Lamar Okoro,Pasadena Pines,Torrance Forge,W,33,4,7,6,9,0
+2026-01-12,Luca Banks,Pasadena Pines,Torrance Forge,W,33,10,7,2,13,1
+2026-01-12,Luca Delgado,Torrance Forge,Pasadena Pines,L,16,4,5,2,8,2
+2026-01-12,Luca Fontaine,Anaheim Blaze,Irvine Comets,W,36,25,6,0,19,4
+2026-01-12,Luca Nakamura,Long Beach Tide,Chino Chill,L,28,23,1,12,21,3
+2026-01-12,Malik Fontaine,Oxnard Orbit,Corona Crown,W,7,1,2,0,1,1
+2026-01-12,Malik Lowry,Corona Crown,Oxnard Orbit,L,12,1,1,0,2,2
+2026-01-12,Malik Okoro,Pasadena Pines,Torrance Forge,W,17,11,1,2,11,0
+2026-01-12,Marcus Dawson,Torrance Forge,Pasadena Pines,L,21,12,3,2,11,3
+2026-01-12,Marcus Delgado,Long Beach Tide,Chino Chill,L,31,33,2,4,18,6
+2026-01-12,Marcus Nakamura,Fullerton Flames,Brea Bolts,L,32,16,8,5,12,4
+2026-01-12,Mateo Abbott,Long Beach Tide,Chino Chill,L,29,6,8,1,12,0
+2026-01-12,Mateo Brooks,Fullerton Flames,Brea Bolts,L,17,5,3,3,7,0
+2026-01-12,Mateo Delgado,Oxnard Orbit,Corona Crown,W,30,12,2,9,18,3
+2026-01-12,Mateo Navarro,Torrance Forge,Pasadena Pines,L,24,5,2,3,5,1
+2026-01-12,Mateo Pruitt,Chino Chill,Long Beach Tide,W,33,23,6,2,19,9
+2026-01-12,Mateo Ruiz,Torrance Forge,Pasadena Pines,L,8,4,2,1,3,0
+2026-01-12,Noah Merritt,Fullerton Flames,Brea Bolts,L,10,6,3,0,4,1
+2026-01-12,Noah Whitaker,Brea Bolts,Fullerton Flames,W,36,26,3,8,22,0
+2026-01-12,Nolan Banks,Torrance Forge,Pasadena Pines,L,31,14,,1,10,3
+2026-01-12,Nolan Hale,Oxnard Orbit,Corona Crown,W,10,2,1,1,2,0
+2026-01-12,Omar Banks,Irvine Comets,Anaheim Blaze,L,23,20,2,8,15,4
+2026-01-12,Rashad Ruiz,Fullerton Flames,Brea Bolts,L,20,14,3,0,16,4
+2026-01-12,Rashad Tran,Long Beach Tide,Chino Chill,L,31,13,8,4,14,2
+2026-01-12,Reggie Nakamura,Chino Chill,Long Beach Tide,W,31,23,4,5,16,3
+2026-01-12,Reggie Pruitt,Oxnard Orbit,Corona Crown,W,25,29,6,0,16,7
+2026-01-12,Silas Beaumont,Anaheim Blaze,Irvine Comets,W,17,19,0,3,13,3
+2026-01-12,Silas Ellison,Brea Bolts,Fullerton Flames,W,30,25,9,3,18,5
+2026-01-12,Silas Fontaine,Corona Crown,Oxnard Orbit,L,26,18,3,2,10,7
+2026-01-12,Silas Okonkwo,Corona Crown,Oxnard Orbit,L,4,1,1,0,1,1
+2026-01-12,Silas Whitaker,Fullerton Flames,Brea Bolts,L,37,11,14,3,11,5
+2026-01-12,Trevor Hale,Pasadena Pines,Torrance Forge,W,11,2,4,1,3,0
+2026-01-12,Trevor Rowe,Corona Crown,Oxnard Orbit,L,28,16,2,1,13,5
+2026-01-12,Tyrell Rowe,Brea Bolts,Fullerton Flames,W,27,9,5,4,8,1
+2026-01-12,Xavier Okoro,Oxnard Orbit,Corona Crown,W,15,7,1,1,6,2
+2026-01-12,Xavier Pryor,Pasadena Pines,Torrance Forge,W,34,9,2,6,9,0
+2026-01-12,Xavier Rowe,Irvine Comets,Anaheim Blaze,L,10,3,0,5,3,1
+2026-01-15,Brandon Ibarra,Pasadena Pines,Brea Bolts,W,11,14,2,0,7,4
+2026-01-15,Brandon Rowe,Oxnard Orbit,Chino Chill,L,26,5,7,1,10,1
+2026-01-15,Caleb Hale,Chino Chill,Oxnard Orbit,W,22,17,2,7,10,4
+2026-01-15,Caleb Ibarra,Chino Chill,Oxnard Orbit,W,26,24,1,1,17,6
+2026-01-15,Caleb Mercer,Oxnard Orbit,Chino Chill,L,30,18,3,2,15,4
+2026-01-15,Corey Fontaine,Brea Bolts,Pasadena Pines,L,13,8,4,2,4,2
+2026-01-15,Corey Hale,Pasadena Pines,Brea Bolts,W,31,10,12,3,7,1
+2026-01-15,Corey Sutton,Corona Crown,Irvine Comets,L,27,29,3,1,17,2
+2026-01-15,Darius Abbott,Irvine Comets,Corona Crown,W,28,24,2,0,18,2
+2026-01-15,Darius Delgado,Corona Crown,Irvine Comets,L,29,28,3,0,20,6
+2026-01-15,Darius Lowry,Irvine Comets,Corona Crown,W,29,31,1,3,19,9
+2026-01-15,Darius Tran,Anaheim Blaze,Torrance Forge,L,36,9,2,5,19,1
+2026-01-15,Devin Navarro,Anaheim Blaze,Torrance Forge,L,29,7,4,3,12,1
+2026-01-15,Devin Pruitt,Chino Chill,Oxnard Orbit,W,34,16,4,4,13,4
+2026-01-15,Devin Rowe,Brea Bolts,Pasadena Pines,L,35,28,8,3,16,5
+2026-01-15,Dominic Okonkwo,Chino Chill,Oxnard Orbit,W,12,5,2,3,5,0
+2026-01-15,Dominic Pryor,Anaheim Blaze,Torrance Forge,L,31,7,4,5,8,3
+2026-01-15,Dominic Rowe,Fullerton Flames,Long Beach Tide,W,31,18,2,5,12,2
+2026-01-15,Dominic Sutton,Long Beach Tide,Fullerton Flames,L,37,23,12,1,14,4
+2026-01-15,Elijah Banks,Brea Bolts,Pasadena Pines,L,34,7,5,2,13,2
+2026-01-15,Elijah Nakamura,Irvine Comets,Corona Crown,W,14,4,6,0,4,0
+2026-01-15,Elijah Sutton,Anaheim Blaze,Torrance Forge,L,17,19,5,1,11,5
+2026-01-15,Everett Brooks,Chino Chill,Oxnard Orbit,W,29,25,2,3,15,2
+2026-01-15,Everett Fontaine,Corona Crown,Irvine Comets,L,30,9,3,4,14,1
+2026-01-15,Gideon Castillo,Fullerton Flames,Long Beach Tide,W,26,22,5,3,13,2
+2026-01-15,Gideon Okonkwo,Long Beach Tide,Fullerton Flames,L,21,7,2,6,7,2
+2026-01-15,Gideon Vance,Brea Bolts,Pasadena Pines,L,11,4,2,0,4,0
+2026-01-15,Hector Abbott,Chino Chill,Oxnard Orbit,W,21,12,8,3,5,3
+2026-01-15,Hector Dawson,Long Beach Tide,Fullerton Flames,L,18,4,8,1,3,2
+2026-01-15,Hector Ellison,Torrance Forge,Anaheim Blaze,W,33,15,9,7,13,7
+2026-01-15,Hector Lowry,Fullerton Flames,Long Beach Tide,W,30,13,5,3,17,3
+2026-01-15,Hector Pruitt,Anaheim Blaze,Torrance Forge,L,29,26,1,4,16,4
+2026-01-15,Isaiah Delgado,Irvine Comets,Corona Crown,W,32,20,15,1,13,2
+2026-01-15,Isaiah Vance,Anaheim Blaze,Torrance Forge,L,14,6,3,1,4,1
+2026-01-15,Jalen Delgado,Brea Bolts,Pasadena Pines,L,14,9,3,2,8,2
+2026-01-15,Jamal Ibarra,Corona Crown,Irvine Comets,L,17,9,2,3,7,1
+2026-01-15,Kendrick Merritt,Torrance Forge,Anaheim Blaze,W,34,31,2,9,22,3
+2026-01-15,Kendrick Tran,Pasadena Pines,Brea Bolts,W,36,15,5,3,19,2
+2026-01-15,Lamar Fontaine,Oxnard Orbit,Chino Chill,L,35,16,5,1,16,2
+2026-01-15,Lamar Kimura,Irvine Comets,Corona Crown,W,8,5,1,1,4,1
+2026-01-15,Lamar Merritt,Torrance Forge,Anaheim Blaze,W,29,21,2,1,14,6
+2026-01-15,Lamar Okoro,Pasadena Pines,Brea Bolts,W,32,19,4,1,15,3
+2026-01-15,Luca Banks,Pasadena Pines,Brea Bolts,W,25,10,2,3,9,2
+2026-01-15,Luca Delgado,Torrance Forge,Anaheim Blaze,W,19,6,3,7,7,0
+2026-01-15,Luca Fontaine,Anaheim Blaze,Torrance Forge,L,32,13,12,2,9,2
+2026-01-15,Luca Nakamura,Long Beach Tide,Fullerton Flames,L,33,26,5,8,23,4
+2026-01-15,Malik Fontaine,Oxnard Orbit,Chino Chill,L,17,12,3,1,10,1
+2026-01-15,Malik Okoro,Pasadena Pines,Brea Bolts,W,16,9,2,4,10,3
+2026-01-15,Marcus Dawson,Torrance Forge,Anaheim Blaze,W,14,7,3,0,5,3
+2026-01-15,Marcus Delgado,Long Beach Tide,Fullerton Flames,L,22,9,1,2,8,5
+2026-01-15,Marcus Nakamura,Fullerton Flames,Long Beach Tide,W,33,16,4,3,16,2
+2026-01-15,Mateo Abbott,Long Beach Tide,Fullerton Flames,L,39,18,2,6,20,3
+2026-01-15,Mateo Brooks,Fullerton Flames,Long Beach Tide,W,14,13,1,3,11,2
+2026-01-15,Mateo Delgado,Oxnard Orbit,Chino Chill,L,37,19,3,10,27,2
+2026-01-15,Mateo Navarro,Torrance Forge,Anaheim Blaze,W,26,20,4,2,16,3
+2026-01-15,Mateo Pruitt,Chino Chill,Oxnard Orbit,W,37,33,11,3,25,8
+2026-01-15,Mateo Ruiz,Torrance Forge,Anaheim Blaze,W,15,11,5,2,7,2
+2026-01-15,Noah Merritt,Fullerton Flames,Long Beach Tide,W,9,2,2,1,2,0
+2026-01-15,Noah Whitaker,Brea Bolts,Pasadena Pines,L,32,12,2,11,14,1
+2026-01-15,Nolan Banks,Torrance Forge,Anaheim Blaze,W,33,25,12,6,16,4
+2026-01-15,Nolan Hale,Oxnard Orbit,Chino Chill,L,19,11,8,1,10,2
+2026-01-15,Omar Banks,Irvine Comets,Corona Crown,W,31,22,4,6,14,6
+2026-01-15,Rashad Ruiz,Fullerton Flames,Long Beach Tide,W,13,16,2,5,8,4
+2026-01-15,Rashad Tran,Long Beach Tide,Fullerton Flames,L,28,17,4,1,11,3
+2026-01-15,Reggie Nakamura,Chino Chill,Oxnard Orbit,W,30,21,4,2,20,3
+2026-01-15,Reggie Pruitt,Oxnard Orbit,Chino Chill,L,31,16,3,1,18,2
+2026-01-15,Silas Beaumont,Anaheim Blaze,Torrance Forge,L,12,10,0,2,7,0
+2026-01-15,Silas Ellison,Brea Bolts,Pasadena Pines,L,33,15,11,8,12,3
+2026-01-15,Silas Fontaine,Corona Crown,Irvine Comets,L,32,10,7,0,7,0
+2026-01-15,Silas Okonkwo,Corona Crown,Irvine Comets,L,14,5,1,0,3,1
+2026-01-15,Silas Whitaker,Fullerton Flames,Long Beach Tide,W,28,10,10,1,6,0
+2026-01-15,Trevor Rowe,Corona Crown,Irvine Comets,L,33,33,8,4,18,7
+2026-01-15,Tyrell Rowe,Brea Bolts,Pasadena Pines,L,29,2,10,1,9,1
+2026-01-15,Xavier Okoro,Oxnard Orbit,Chino Chill,L,18,17,0,2,21,3
+2026-01-15,Xavier Pryor,Pasadena Pines,Brea Bolts,W,33,32,4,8,25,6
+2026-01-15,Xavier Rowe,Irvine Comets,Corona Crown,W,20,23,3,3,18,1
+2026-01-18,Andre Beaumont,Long Beach Tide,Oxnard Orbit,W,16,9,1,1,7,2
+2026-01-18,Brandon Ibarra,Pasadena Pines,Fullerton Flames,W,9,11,7,0,9,5
+2026-01-18,Caleb Hale,Chino Chill,Irvine Comets,W,13,3,2,1,6,0
+2026-01-18,Caleb Ibarra,Chino Chill,Irvine Comets,W,27,13,1,8,9,2
+2026-01-18,Caleb Mercer,Oxnard Orbit,Long Beach Tide,L,33,31,5,2,25,6
+2026-01-18,Corey Fontaine,Brea Bolts,Anaheim Blaze,L,14,15,5,1,8,3
+2026-01-18,Corey Hale,Pasadena Pines,Fullerton Flames,W,33,25,7,4,19,9
+2026-01-18,Corey Sutton,Corona Crown,Torrance Forge,W,22,13,2,3,12,3
+2026-01-18,Darius Abbott,Irvine Comets,Chino Chill,L,20,10,3,1,11,1
+2026-01-18,Darius Delgado,Corona Crown,Torrance Forge,W,30,15,5,1,19,4
+2026-01-18,Darius Lowry,Irvine Comets,Chino Chill,L,32,15,3,3,23,3
+2026-01-18,Darius Tran,Anaheim Blaze,Brea Bolts,W,26,31,3,2,23,4
+2026-01-18,Devin Navarro,Anaheim Blaze,Brea Bolts,W,32,22,9,1,18,6
+2026-01-18,Devin Pruitt,Chino Chill,Irvine Comets,W,31,12,10,0,11,3
+2026-01-18,Devin Rowe,Brea Bolts,Anaheim Blaze,L,32,6,9,2,15,0
+2026-01-18,Dominic Okonkwo,Chino Chill,Irvine Comets,W,10,6,0,0,6,2
+2026-01-18,Dominic Pryor,Anaheim Blaze,Brea Bolts,W,30,21,2,2,12,4
+2026-01-18,Dominic Rowe,Fullerton Flames,Pasadena Pines,L,34,25,3,8,17,4
+2026-01-18,Dominic Sutton,Long Beach Tide,Oxnard Orbit,W,28,19,10,0,11,8
+2026-01-18,Elijah Banks,Brea Bolts,Anaheim Blaze,L,34,22,7,4,26,6
+2026-01-18,Elijah Nakamura,Irvine Comets,Chino Chill,L,15,4,4,3,6,0
+2026-01-18,Elijah Sutton,Anaheim Blaze,Brea Bolts,W,12,5,1,2,3,3
+2026-01-18,Everett Brooks,Chino Chill,Irvine Comets,W,31,29,2,4,20,6
+2026-01-18,Everett Fontaine,Corona Crown,Torrance Forge,W,27,17,4,7,18,4
+2026-01-18,Gideon Castillo,Fullerton Flames,Pasadena Pines,L,33,24,4,5,20,6
+2026-01-18,Gideon Okonkwo,Long Beach Tide,Oxnard Orbit,W,4,3,1,1,3,0
+2026-01-18,Gideon Vance,Brea Bolts,Anaheim Blaze,L,15,7,3,3,4,0
+2026-01-18,Hector Abbott,Chino Chill,Irvine Comets,W,11,0,6,0,0,0
+2026-01-18,Hector Ellison,Torrance Forge,Corona Crown,L,27,20,3,1,12,3
+2026-01-18,Hector Lowry,Fullerton Flames,Pasadena Pines,L,27,12,4,3,10,2
+2026-01-18,Hector Pruitt,Anaheim Blaze,Brea Bolts,W,33,18,4,12,15,2
+2026-01-18,Isaiah Delgado,Irvine Comets,Chino Chill,L,33,12,9,0,9,1
+2026-01-18,Isaiah Vance,Anaheim Blaze,Brea Bolts,W,6,0,0,0,0,0
+2026-01-18,Jalen Delgado,Brea Bolts,Anaheim Blaze,L,16,6,3,2,10,2
+2026-01-18,Jamal Ibarra,Corona Crown,Torrance Forge,W,13,13,1,4,13,2
+2026-01-18,Kendrick Tran,Pasadena Pines,Fullerton Flames,W,24,13,3,1,12,2
+2026-01-18,Lamar Kimura,Irvine Comets,Chino Chill,L,11,10,3,1,11,1
+2026-01-18,Lamar Merritt,Torrance Forge,Corona Crown,L,29,14,1,1,13,2
+2026-01-18,Lamar Okoro,Pasadena Pines,Fullerton Flames,W,33,19,7,1,18,5
+2026-01-18,Luca Banks,Pasadena Pines,Fullerton Flames,W,33,7,3,4,12,2
+2026-01-18,Luca Delgado,Torrance Forge,Corona Crown,L,13,10,0,1,7,2
+2026-01-18,Luca Fontaine,Anaheim Blaze,Brea Bolts,W,31,13,6,1,10,4
+2026-01-18,Luca Nakamura,Long Beach Tide,Oxnard Orbit,W,27,25,2,6,23,5
+2026-01-18,Malik Lowry,Corona Crown,Torrance Forge,W,19,0,2,1,3,0
+2026-01-18,Malik Okoro,Pasadena Pines,Fullerton Flames,W,16,11,3,1,8,1
+2026-01-18,Marcus Dawson,Torrance Forge,Corona Crown,L,10,0,1,2,1,0
+2026-01-18,Marcus Delgado,Long Beach Tide,Oxnard Orbit,W,37,27,6,3,25,7
+2026-01-18,Marcus Nakamura,Fullerton Flames,Pasadena Pines,L,33,33,3,7,24,14
+2026-01-18,Mateo Abbott,Long Beach Tide,Oxnard Orbit,W,27,12,6,1,8,4
+2026-01-18,Mateo Brooks,Fullerton Flames,Pasadena Pines,L,9,0,0,0,1,0
+2026-01-18,Mateo Delgado,Oxnard Orbit,Long Beach Tide,L,24,12,0,5,9,3
+2026-01-18,Mateo Navarro,Torrance Forge,Corona Crown,L,30,16,3,4,18,6
+2026-01-18,Mateo Pruitt,Chino Chill,Irvine Comets,W,39,24,11,2,24,9
+2026-01-18,Mateo Ruiz,Torrance Forge,Corona Crown,L,11,2,1,1,4,0
+2026-01-18,Noah Merritt,Fullerton Flames,Pasadena Pines,L,4,2,2,1,1,0
+2026-01-18,Noah Whitaker,Brea Bolts,Anaheim Blaze,L,32,11,2,5,12,5
+2026-01-18,Nolan Banks,Torrance Forge,Corona Crown,L,28,12,5,0,11,2
+2026-01-18,Nolan Hale,Oxnard Orbit,Long Beach Tide,L,22,7,3,3,6,5
+2026-01-18,Omar Banks,Irvine Comets,Chino Chill,L,31,14,2,4,15,1
+2026-01-18,Rashad Ruiz,Fullerton Flames,Pasadena Pines,L,12,3,2,2,6,1
+2026-01-18,Rashad Tran,Long Beach Tide,Oxnard Orbit,W,31,14,7,1,16,6
+2026-01-18,Reggie Nakamura,Chino Chill,Irvine Comets,W,30,7,1,6,12,1
+2026-01-18,Reggie Pruitt,Oxnard Orbit,Long Beach Tide,L,28,21,4,3,13,4
+2026-01-18,Silas Beaumont,Anaheim Blaze,Brea Bolts,W,15,3,0,4,7,1
+2026-01-18,Silas Ellison,Brea Bolts,Anaheim Blaze,L,29,19,8,2,13,1
+2026-01-18,Silas Okonkwo,Corona Crown,Torrance Forge,W,13,8,2,1,7,1
+2026-01-18,Silas Whitaker,Fullerton Flames,Pasadena Pines,L,36,20,9,3,17,4
+2026-01-18,Trevor Hale,Pasadena Pines,Fullerton Flames,W,11,8,1,2,5,2
+2026-01-18,Trevor Rowe,Corona Crown,Torrance Forge,W,30,25,6,0,19,1
+2026-01-18,Tyrell Rowe,Brea Bolts,Anaheim Blaze,L,26,9,10,2,7,3
+2026-01-18,Xavier Okoro,Oxnard Orbit,Long Beach Tide,L,19,14,1,4,13,2
+2026-01-18,Xavier Pryor,Pasadena Pines,Fullerton Flames,W,29,29,3,4,19,2
+2026-01-18,Xavier Rowe,Irvine Comets,Chino Chill,L,19,8,1,3,10,1
+2026-01-21,Andre Beaumont,Long Beach Tide,Pasadena Pines,W,13,6,0,0,7,3
+2026-01-21,Andre Pruitt,Irvine Comets,Oxnard Orbit,W,31,22,12,1,14,5
+2026-01-21,Brandon Ibarra,Pasadena Pines,Long Beach Tide,L,16,12,3,2,9,1
+2026-01-21,Brandon Rowe,Oxnard Orbit,Irvine Comets,L,25,12,6,1,9,0
+2026-01-21,Caleb Hale,Chino Chill,Torrance Forge,L,17,10,0,3,8,1
+2026-01-21,Caleb Ibarra,Chino Chill,Torrance Forge,L,27,19,4,5,14,6
+2026-01-21,Caleb Mercer,Oxnard Orbit,Irvine Comets,L,27,6,3,3,11,1
+2026-01-21,Corey Fontaine,Brea Bolts,Corona Crown,W,14,6,4,0,4,0
+2026-01-21,Corey Hale,Pasadena Pines,Long Beach Tide,L,28,20,11,4,18,5
+2026-01-21,Corey Sutton,Corona Crown,Brea Bolts,L,31,8,6,7,14,1
+2026-01-21,Darius Abbott,Irvine Comets,Oxnard Orbit,W,27,21,4,5,20,2
+2026-01-21,Darius Delgado,Corona Crown,Brea Bolts,L,31,18,8,3,21,2
+2026-01-21,Darius Lowry,Irvine Comets,Oxnard Orbit,W,25,15,0,4,13,4
+2026-01-21,Darius Tran,Anaheim Blaze,Fullerton Flames,W,33,8,2,7,15,0
+2026-01-21,Devin Navarro,Anaheim Blaze,Fullerton Flames,W,26,10,7,0,14,5
+2026-01-21,Devin Pruitt,Chino Chill,Torrance Forge,L,35,12,7,2,12,0
+2026-01-21,Devin Rowe,Brea Bolts,Corona Crown,W,31,11,10,3,13,6
+2026-01-21,Dominic Okonkwo,Chino Chill,Torrance Forge,L,11,9,3,0,6,1
+2026-01-21,Dominic Pryor,Anaheim Blaze,Fullerton Flames,W,33,20,5,4,21,8
+2026-01-21,Dominic Rowe,Fullerton Flames,Anaheim Blaze,L,34,21,2,7,14,6
+2026-01-21,Dominic Sutton,Long Beach Tide,Pasadena Pines,W,31,18,13,3,13,7
+2026-01-21,Elijah Banks,Brea Bolts,Corona Crown,W,28,31,3,5,26,5
+2026-01-21,Elijah Nakamura,Irvine Comets,Oxnard Orbit,W,14,8,6,0,8,3
+2026-01-21,Elijah Sutton,Anaheim Blaze,Fullerton Flames,W,15,10,4,2,6,2
+2026-01-21,Everett Brooks,Chino Chill,Torrance Forge,L,38,17,7,6,16,5
+2026-01-21,Everett Fontaine,Corona Crown,Brea Bolts,L,29,8,2,4,9,3
+2026-01-21,Gideon Castillo,Fullerton Flames,Anaheim Blaze,L,28,13,1,2,16,3
+2026-01-21,Gideon Okonkwo,Long Beach Tide,Pasadena Pines,W,20,16,1,2,14,3
+2026-01-21,Gideon Vance,Brea Bolts,Corona Crown,W,17,8,2,5,6,2
+2026-01-21,Hector Abbott,Chino Chill,Torrance Forge,L,18,11,3,1,5,1
+2026-01-21,Hector Dawson,Long Beach Tide,Pasadena Pines,W,14,6,6,1,5,1
+2026-01-21,Hector Ellison,Torrance Forge,Chino Chill,W,30,30,4,4,19,6
+2026-01-21,Hector Lowry,Fullerton Flames,Anaheim Blaze,L,31,15,0,0,14,3
+2026-01-21,Hector Pruitt,Anaheim Blaze,Fullerton Flames,W,34,28,2,10,19,1
+2026-01-21,Isaiah Delgado,Irvine Comets,Oxnard Orbit,W,31,26,7,2,12,7
+2026-01-21,Isaiah Vance,Anaheim Blaze,Fullerton Flames,W,11,0,1,2,3,0
+2026-01-21,Jalen Delgado,Brea Bolts,Corona Crown,W,11,3,1,3,5,2
+2026-01-21,Jamal Ibarra,Corona Crown,Brea Bolts,L,9,10,3,2,7,0
+2026-01-21,Kendrick Tran,Pasadena Pines,Long Beach Tide,L,33,11,2,1,16,4
+2026-01-21,Lamar Fontaine,Oxnard Orbit,Irvine Comets,L,27,10,6,6,11,3
+2026-01-21,Lamar Kimura,Irvine Comets,Oxnard Orbit,W,10,10,1,0,7,2
+2026-01-21,Lamar Merritt,Torrance Forge,Chino Chill,W,34,19,6,2,18,3
+2026-01-21,Lamar Okoro,Pasadena Pines,Long Beach Tide,L,36,22,3,2,21,6
+2026-01-21,Luca Banks,Pasadena Pines,Long Beach Tide,L,27,21,4,0,16,7
+2026-01-21,Luca Delgado,Torrance Forge,Chino Chill,W,11,4,1,2,9,2
+2026-01-21,Luca Fontaine,Anaheim Blaze,Fullerton Flames,W,33,23,8,2,14,5
+2026-01-21,Luca Nakamura,Long Beach Tide,Pasadena Pines,W,27,38,1,9,27,5
+2026-01-21,Malik Fontaine,Oxnard Orbit,Irvine Comets,L,12,9,3,2,5,1
+2026-01-21,Malik Lowry,Corona Crown,Brea Bolts,L,11,4,1,0,5,2
+2026-01-21,Malik Okoro,Pasadena Pines,Long Beach Tide,L,11,6,2,3,6,4
+2026-01-21,Marcus Dawson,Torrance Forge,Chino Chill,W,16,12,0,1,9,3
+2026-01-21,Marcus Delgado,Long Beach Tide,Pasadena Pines,W,31,19,2,5,24,2
+2026-01-21,Marcus Nakamura,Fullerton Flames,Anaheim Blaze,L,33,22,4,3,15,10
+2026-01-21,Mateo Abbott,Long Beach Tide,Pasadena Pines,W,33,21,8,3,23,2
+2026-01-21,Mateo Brooks,Fullerton Flames,Anaheim Blaze,L,9,7,0,0,7,2
+2026-01-21,Mateo Delgado,Oxnard Orbit,Irvine Comets,L,28,21,0,9,13,4
+2026-01-21,Mateo Navarro,Torrance Forge,Chino Chill,W,32,28,2,4,22,4
+2026-01-21,Mateo Pruitt,Chino Chill,Torrance Forge,L,34,14,5,3,10,2
+2026-01-21,Mateo Ruiz,Torrance Forge,Chino Chill,W,22,17,8,1,8,4
+2026-01-21,Noah Whitaker,Brea Bolts,Corona Crown,W,33,14,3,8,14,1
+2026-01-21,Nolan Banks,Torrance Forge,Chino Chill,W,30,21,11,1,14,4
+2026-01-21,Nolan Hale,Oxnard Orbit,Irvine Comets,L,18,7,3,0,6,1
+2026-01-21,Omar Banks,Irvine Comets,Oxnard Orbit,W,32,23,1,6,23,7
+2026-01-21,Rashad Ruiz,Fullerton Flames,Anaheim Blaze,L,7,2,0,0,1,0
+2026-01-21,Rashad Tran,Long Beach Tide,Pasadena Pines,W,27,12,9,3,12,6
+2026-01-21,Reggie Nakamura,Chino Chill,Torrance Forge,L,33,33,1,0,21,6
+2026-01-21,Reggie Pruitt,Oxnard Orbit,Irvine Comets,L,25,10,3,2,10,3
+2026-01-21,Silas Beaumont,Anaheim Blaze,Fullerton Flames,W,16,9,2,6,10,3
+2026-01-21,Silas Ellison,Brea Bolts,Corona Crown,W,36,6,6,7,15,1
+2026-01-21,Silas Fontaine,Corona Crown,Brea Bolts,L,34,16,9,1,13,2
+2026-01-21,Silas Okonkwo,Corona Crown,Brea Bolts,L,9,2,1,1,2,0
+2026-01-21,Silas Whitaker,Fullerton Flames,Anaheim Blaze,L,31,21,4,1,16,4
+2026-01-21,Trevor Hale,Pasadena Pines,Long Beach Tide,L,21,14,4,0,9,2
+2026-01-21,Trevor Rowe,Corona Crown,Brea Bolts,L,37,18,5,3,15,4
+2026-01-21,Tyrell Rowe,Brea Bolts,Corona Crown,W,36,20,11,2,16,3
+2026-01-21,Xavier Okoro,Oxnard Orbit,Irvine Comets,L,17,19,2,3,14,4
+2026-01-21,Xavier Pryor,Pasadena Pines,Long Beach Tide,L,30,15,1,5,17,3
+2026-01-21,Xavier Rowe,Irvine Comets,Oxnard Orbit,W,5,6,0,0,5,1
+2026-01-24,Andre Beaumont,Long Beach Tide,Irvine Comets,L,16,6,3,0,4,0
+2026-01-24,Andre Pruitt,Irvine Comets,Long Beach Tide,W,31,7,4,0,6,0
+2026-01-24,Brandon Ibarra,Pasadena Pines,Anaheim Blaze,L,13,4,2,1,3,0
+2026-01-24,Brandon Rowe,Oxnard Orbit,Torrance Forge,W,33,26,15,3,14,6
+2026-01-24,Caleb Hale,Chino Chill,Brea Bolts,L,18,6,4,4,5,0
+2026-01-24,Caleb Ibarra,Chino Chill,Brea Bolts,L,28,12,4,4,13,1
+2026-01-24,Caleb Mercer,Oxnard Orbit,Torrance Forge,W,38,29,5,3,16,7
+2026-01-24,Corey Hale,Pasadena Pines,Anaheim Blaze,L,32,25,7,5,15,2
+2026-01-24,Corey Sutton,Corona Crown,Fullerton Flames,L,32,5,2,2,9,3
+2026-01-24,Darius Delgado,Corona Crown,Fullerton Flames,L,35,18,3,2,21,4
+2026-01-24,Darius Lowry,Irvine Comets,Long Beach Tide,W,33,25,3,5,21,4
+2026-01-24,Darius Tran,Anaheim Blaze,Pasadena Pines,W,33,28,2,6,18,7
+2026-01-24,Devin Navarro,Anaheim Blaze,Pasadena Pines,W,29,9,1,1,8,2
+2026-01-24,Devin Pruitt,Chino Chill,Brea Bolts,L,30,7,6,3,11,2
+2026-01-24,Devin Rowe,Brea Bolts,Chino Chill,W,31,24,4,5,16,5
+2026-01-24,Dominic Okonkwo,Chino Chill,Brea Bolts,L,8,0,1,2,1,0
+2026-01-24,Dominic Pryor,Anaheim Blaze,Pasadena Pines,W,33,27,4,3,24,8
+2026-01-24,Dominic Rowe,Fullerton Flames,Corona Crown,W,33,14,1,5,16,2
+2026-01-24,Dominic Sutton,Long Beach Tide,Irvine Comets,L,22,9,8,0,13,2
+2026-01-24,Elijah Banks,Brea Bolts,Chino Chill,W,28,26,3,4,18,4
+2026-01-24,Elijah Sutton,Anaheim Blaze,Pasadena Pines,W,15,5,2,0,10,2
+2026-01-24,Everett Brooks,Chino Chill,Brea Bolts,L,28,10,3,2,12,2
+2026-01-24,Everett Fontaine,Corona Crown,Fullerton Flames,L,25,10,1,9,12,6
+2026-01-24,Gideon Castillo,Fullerton Flames,Corona Crown,W,30,11,1,1,10,2
+2026-01-24,Gideon Okonkwo,Long Beach Tide,Irvine Comets,L,18,7,3,2,7,0
+2026-01-24,Gideon Vance,Brea Bolts,Chino Chill,W,12,1,1,2,1,1
+2026-01-24,Hector Abbott,Chino Chill,Brea Bolts,L,19,10,8,0,7,2
+2026-01-24,Hector Ellison,Torrance Forge,Oxnard Orbit,L,28,27,3,3,14,0
+2026-01-24,Hector Lowry,Fullerton Flames,Corona Crown,W,33,20,4,4,18,5
+2026-01-24,Hector Pruitt,Anaheim Blaze,Pasadena Pines,W,30,18,2,11,12,3
+2026-01-24,Isaiah Delgado,Irvine Comets,Long Beach Tide,W,29,10,8,0,10,1
+2026-01-24,Isaiah Vance,Anaheim Blaze,Pasadena Pines,W,18,16,3,1,11,2
+2026-01-24,Jalen Delgado,Brea Bolts,Chino Chill,W,10,5,1,1,6,2
+2026-01-24,Jamal Ibarra,Corona Crown,Fullerton Flames,L,12,12,0,4,9,1
+2026-01-24,Kendrick Merritt,Torrance Forge,Oxnard Orbit,L,28,30,2,5,22,4
+2026-01-24,Kendrick Tran,Pasadena Pines,Anaheim Blaze,L,25,19,4,2,11,4
+2026-01-24,Lamar Fontaine,Oxnard Orbit,Torrance Forge,W,38,29,5,4,17,6
+2026-01-24,Lamar Kimura,Irvine Comets,Long Beach Tide,W,12,7,2,1,5,1
+2026-01-24,Lamar Okoro,Pasadena Pines,Anaheim Blaze,L,31,19,8,0,15,5
+2026-01-24,Luca Banks,Pasadena Pines,Anaheim Blaze,L,31,15,3,3,15,2
+2026-01-24,Luca Delgado,Torrance Forge,Oxnard Orbit,L,16,8,2,1,8,0
+2026-01-24,Luca Fontaine,Anaheim Blaze,Pasadena Pines,W,35,25,8,4,18,7
+2026-01-24,Malik Fontaine,Oxnard Orbit,Torrance Forge,W,14,15,2,2,12,1
+2026-01-24,Malik Lowry,Corona Crown,Fullerton Flames,L,14,3,2,2,6,2
+2026-01-24,Malik Okoro,Pasadena Pines,Anaheim Blaze,L,15,10,3,3,7,0
+2026-01-24,Marcus Dawson,Torrance Forge,Oxnard Orbit,L,8,6,3,0,4,1
+2026-01-24,Marcus Delgado,Long Beach Tide,Irvine Comets,L,26,13,1,0,13,3
+2026-01-24,Marcus Nakamura,Fullerton Flames,Corona Crown,W,25,19,4,3,14,1
+2026-01-24,Mateo Abbott,Long Beach Tide,Irvine Comets,L,22,18,0,1,14,4
+2026-01-24,Mateo Brooks,Fullerton Flames,Corona Crown,W,12,15,1,1,10,2
+2026-01-24,Mateo Navarro,Torrance Forge,Oxnard Orbit,L,27,28,5,2,21,6
+2026-01-24,Mateo Pruitt,Chino Chill,Brea Bolts,L,23,12,6,1,6,3
+2026-01-24,Mateo Ruiz,Torrance Forge,Oxnard Orbit,L,18,2,1,1,5,0
+2026-01-24,Noah Merritt,Fullerton Flames,Corona Crown,W,14,17,3,0,11,3
+2026-01-24,Noah Whitaker,Brea Bolts,Chino Chill,W,32,14,2,3,14,3
+2026-01-24,Nolan Banks,Torrance Forge,Oxnard Orbit,L,29,13,7,1,8,3
+2026-01-24,Nolan Hale,Oxnard Orbit,Torrance Forge,W,19,14,5,1,7,4
+2026-01-24,Omar Banks,Irvine Comets,Long Beach Tide,W,32,23,3,11,21,7
+2026-01-24,Rashad Ruiz,Fullerton Flames,Corona Crown,W,12,5,4,1,7,1
+2026-01-24,Rashad Tran,Long Beach Tide,Irvine Comets,L,27,30,3,4,21,3
+2026-01-24,Reggie Nakamura,Chino Chill,Brea Bolts,L,34,16,4,11,16,4
+2026-01-24,Reggie Pruitt,Oxnard Orbit,Torrance Forge,W,25,20,3,4,11,5
+2026-01-24,Silas Beaumont,Anaheim Blaze,Pasadena Pines,W,10,10,0,5,9,3
+2026-01-24,Silas Ellison,Brea Bolts,Chino Chill,W,27,11,5,4,12,5
+2026-01-24,Silas Fontaine,Corona Crown,Fullerton Flames,L,30,18,10,3,10,5
+2026-01-24,Silas Okonkwo,Corona Crown,Fullerton Flames,L,18,15,3,0,12,3
+2026-01-24,Silas Whitaker,Fullerton Flames,Corona Crown,W,33,14,10,2,11,2
+2026-01-24,Trevor Hale,Pasadena Pines,Anaheim Blaze,L,18,15,8,0,9,2
+2026-01-24,Trevor Rowe,Corona Crown,Fullerton Flames,L,26,22,5,4,15,4
+2026-01-24,Tyrell Rowe,Brea Bolts,Chino Chill,W,32,21,8,4,19,6
+2026-01-24,Xavier Okoro,Oxnard Orbit,Torrance Forge,W,15,3,2,3,4,1
+2026-01-24,Xavier Pryor,Pasadena Pines,Anaheim Blaze,L,29,20,1,3,15,3
+2026-01-24,Xavier Rowe,Irvine Comets,Long Beach Tide,W,17,13,2,3,12,3
+2026-01-27,Andre Beaumont,Long Beach Tide,Anaheim Blaze,L,20,10,4,1,7,2
+2026-01-27,Andre Pruitt,Irvine Comets,Torrance Forge,W,37,31,5,3,20,7
+2026-01-27,Brandon Ibarra,Pasadena Pines,Corona Crown,W,15,3,6,0,3,2
+2026-01-27,Brandon Rowe,Oxnard Orbit,Brea Bolts,L,35,12,7,1,14,4
+2026-01-27,Caleb Hale,Chino Chill,Fullerton Flames,L,23,19,3,4,18,5
+2026-01-27,Caleb Ibarra,Chino Chill,Fullerton Flames,L,30,23,5,5,19,7
+2026-01-27,Corey Fontaine,Brea Bolts,Oxnard Orbit,W,18,14,6,1,7,2
+2026-01-27,Corey Hale,Pasadena Pines,Corona Crown,W,36,27,15,2,15,3
+2026-01-27,Corey Sutton,Corona Crown,Pasadena Pines,L,32,33,3,5,20,6
+2026-01-27,Darius Abbott,Irvine Comets,Torrance Forge,W,35,28,9,2,20,7
+2026-01-27,Darius Delgado,Corona Crown,Pasadena Pines,L,30,21,4,1,20,4
+2026-01-27,Darius Lowry,Irvine Comets,Torrance Forge,W,30,14,2,1,18,6
+2026-01-27,Darius Tran,Anaheim Blaze,Long Beach Tide,W,26,17,3,2,15,3
+2026-01-27,Devin Navarro,Anaheim Blaze,Long Beach Tide,W,36,28,12,0,20,5
+2026-01-27,Devin Rowe,Brea Bolts,Oxnard Orbit,W,26,11,3,1,8,2
+2026-01-27,Dominic Okonkwo,Chino Chill,Fullerton Flames,L,9,8,1,2,5,2
+2026-01-27,Dominic Pryor,Anaheim Blaze,Long Beach Tide,W,35,22,5,2,14,2
+2026-01-27,Dominic Rowe,Fullerton Flames,Chino Chill,W,28,6,3,9,12,2
+2026-01-27,Dominic Sutton,Long Beach Tide,Anaheim Blaze,L,27,14,8,1,12,5
+2026-01-27,Elijah Banks,Brea Bolts,Oxnard Orbit,W,33,22,2,4,18,1
+2026-01-27,Elijah Nakamura,Irvine Comets,Torrance Forge,W,12,9,5,0,6,3
+2026-01-27,Elijah Sutton,Anaheim Blaze,Long Beach Tide,W,19,9,5,0,9,2
+2026-01-27,Everett Fontaine,Corona Crown,Pasadena Pines,L,29,11,6,8,11,6
+2026-01-27,Gideon Castillo,Fullerton Flames,Chino Chill,W,34,22,2,3,23,6
+2026-01-27,Gideon Okonkwo,Long Beach Tide,Anaheim Blaze,L,13,5,1,2,8,3
+2026-01-27,Gideon Vance,Brea Bolts,Oxnard Orbit,W,16,18,1,2,11,4
+2026-01-27,Hector Abbott,Chino Chill,Fullerton Flames,L,25,15,12,1,10,6
+2026-01-27,Hector Dawson,Long Beach Tide,Anaheim Blaze,L,11,7,2,0,4,0
+2026-01-27,Hector Ellison,Torrance Forge,Irvine Comets,L,32,27,8,1,23,9
+2026-01-27,Hector Lowry,Fullerton Flames,Chino Chill,W,29,20,3,4,21,6
+2026-01-27,Hector Pruitt,Anaheim Blaze,Long Beach Tide,W,32,25,1,10,19,3
+2026-01-27,Isaiah Vance,Anaheim Blaze,Long Beach Tide,W,22,5,2,3,8,0
+2026-01-27,Jalen Delgado,Brea Bolts,Oxnard Orbit,W,15,9,2,2,7,3
+2026-01-27,Jamal Ibarra,Corona Crown,Pasadena Pines,L,12,2,0,5,7,0
+2026-01-27,Kendrick Merritt,Torrance Forge,Irvine Comets,L,31,22,3,8,18,6
+2026-01-27,Kendrick Tran,Pasadena Pines,Corona Crown,W,36,28,2,3,24,6
+2026-01-27,Lamar Fontaine,Oxnard Orbit,Brea Bolts,L,30,16,2,4,14,2
+2026-01-27,Lamar Kimura,Irvine Comets,Torrance Forge,W,10,2,3,0,7,0
+2026-01-27,Lamar Okoro,Pasadena Pines,Corona Crown,W,34,31,5,1,19,4
+2026-01-27,Luca Banks,Pasadena Pines,Corona Crown,W,26,17,7,0,14,1
+2026-01-27,Luca Delgado,Torrance Forge,Irvine Comets,L,15,6,0,2,4,1
+2026-01-27,Luca Fontaine,Anaheim Blaze,Long Beach Tide,W,30,21,11,1,15,7
+2026-01-27,Luca Nakamura,Long Beach Tide,Anaheim Blaze,L,30,17,3,5,18,2
+2026-01-27,Malik Fontaine,Oxnard Orbit,Brea Bolts,L,17,16,3,3,12,2
+2026-01-27,Malik Lowry,Corona Crown,Pasadena Pines,L,14,9,3,0,6,2
+2026-01-27,Malik Okoro,Pasadena Pines,Corona Crown,W,17,8,2,1,6,3
+2026-01-27,Marcus Dawson,Torrance Forge,Irvine Comets,L,17,4,3,1,7,0
+2026-01-27,Marcus Delgado,Long Beach Tide,Anaheim Blaze,L,34,17,2,3,16,2
+2026-01-27,Marcus Nakamura,Fullerton Flames,Chino Chill,W,33,28,7,3,21,5
+2026-01-27,Mateo Abbott,Long Beach Tide,Anaheim Blaze,L,28,14,2,2,16,3
+2026-01-27,Mateo Brooks,Fullerton Flames,Chino Chill,W,14,15,1,3,14,3
+2026-01-27,Mateo Delgado,Oxnard Orbit,Brea Bolts,L,30,36,3,7,29,6
+2026-01-27,Mateo Navarro,Torrance Forge,Irvine Comets,L,25,21,2,2,15,2
+2026-01-27,Mateo Pruitt,Chino Chill,Fullerton Flames,L,26,11,6,1,10,0
+2026-01-27,Mateo Ruiz,Torrance Forge,Irvine Comets,L,7,0,5,1,0,0
+2026-01-27,Noah Merritt,Fullerton Flames,Chino Chill,W,18,13,5,0,9,4
+2026-01-27,Noah Whitaker,Brea Bolts,Oxnard Orbit,W,37,23,3,4,29,4
+2026-01-27,Nolan Banks,Torrance Forge,Irvine Comets,L,28,13,9,2,7,2
+2026-01-27,Nolan Hale,Oxnard Orbit,Brea Bolts,L,22,3,5,3,2,1
+2026-01-27,Omar Banks,Irvine Comets,Torrance Forge,W,32,24,4,6,20,4
+2026-01-27,Rashad Ruiz,Fullerton Flames,Chino Chill,W,12,7,5,0,6,1
+2026-01-27,Rashad Tran,Long Beach Tide,Anaheim Blaze,L,27,17,4,1,15,2
+2026-01-27,Reggie Nakamura,Chino Chill,Fullerton Flames,L,34,20,7,8,22,6
+2026-01-27,Reggie Pruitt,Oxnard Orbit,Brea Bolts,L,28,8,1,1,9,0
+2026-01-27,Silas Beaumont,Anaheim Blaze,Long Beach Tide,W,9,1,1,2,2,1
+2026-01-27,Silas Ellison,Brea Bolts,Oxnard Orbit,W,25,10,1,3,15,2
+2026-01-27,Silas Okonkwo,Corona Crown,Pasadena Pines,L,21,8,6,2,8,1
+2026-01-27,Silas Whitaker,Fullerton Flames,Chino Chill,W,28,10,8,1,7,1
+2026-01-27,Trevor Hale,Pasadena Pines,Corona Crown,W,11,9,1,0,7,4
+2026-01-27,Trevor Rowe,Corona Crown,Pasadena Pines,L,30,20,4,0,15,2
+2026-01-27,Tyrell Rowe,Brea Bolts,Oxnard Orbit,W,35,18,10,5,14,2
+2026-01-27,Xavier Okoro,Oxnard Orbit,Brea Bolts,L,10,6,3,5,7,1
+2026-01-27,Xavier Pryor,Pasadena Pines,Corona Crown,W,27,8,4,8,13,3
+2026-01-27,Xavier Rowe,Irvine Comets,Torrance Forge,W,11,16,0,2,12,3
+2026-01-30,Andre Beaumont,Long Beach Tide,Torrance Forge,L,12,16,2,1,8,4
+2026-01-30,Andre Pruitt,Irvine Comets,Brea Bolts,W,27,25,5,3,17,4
+2026-01-30,Brandon Ibarra,Pasadena Pines,Chino Chill,L,16,6,3,1,4,1
+2026-01-30,Brandon Rowe,Oxnard Orbit,Fullerton Flames,W,37,19,16,5,10,4
+2026-01-30,Caleb Hale,Chino Chill,Pasadena Pines,W,16,9,0,3,10,2
+2026-01-30,Caleb Ibarra,Chino Chill,Pasadena Pines,W,25,16,2,7,15,2
+2026-01-30,Caleb Mercer,Oxnard Orbit,Fullerton Flames,W,34,27,6,1,18,6
+2026-01-30,Corey Fontaine,Brea Bolts,Irvine Comets,L,21,16,3,0,10,3
+2026-01-30,Corey Hale,Pasadena Pines,Chino Chill,L,29,14,12,2,15,4
+2026-01-30,Corey Sutton,Corona Crown,Anaheim Blaze,W,30,17,4,4,16,6
+2026-01-30,Darius Abbott,Irvine Comets,Brea Bolts,W,32,26,4,2,22,6
+2026-01-30,Darius Delgado,Corona Crown,Anaheim Blaze,W,33,33,4,4,20,5
+2026-01-30,Darius Lowry,Irvine Comets,Brea Bolts,W,35,35,3,4,22,2
+2026-01-30,Darius Tran,Anaheim Blaze,Corona Crown,L,35,15,4,3,16,3
+2026-01-30,Devin Navarro,Anaheim Blaze,Corona Crown,L,26,16,1,2,13,6
+2026-01-30,Devin Pruitt,Chino Chill,Pasadena Pines,W,30,19,10,1,14,5
+2026-01-30,Devin Rowe,Brea Bolts,Irvine Comets,L,31,22,6,2,18,2
+2026-01-30,Dominic Okonkwo,Chino Chill,Pasadena Pines,W,19,19,6,3,11,4
+2026-01-30,Dominic Pryor,Anaheim Blaze,Corona Crown,L,35,18,4,2,19,7
+2026-01-30,Dominic Rowe,Fullerton Flames,Oxnard Orbit,L,31,23,4,7,21,7
+2026-01-30,Dominic Sutton,Long Beach Tide,Torrance Forge,L,34,23,8,1,15,7
+2026-01-30,Elijah Banks,Brea Bolts,Irvine Comets,L,31,45,0,1,27,9
+2026-01-30,Elijah Nakamura,Irvine Comets,Brea Bolts,W,15,11,1,0,7,2
+2026-01-30,Elijah Sutton,Anaheim Blaze,Corona Crown,L,6,3,1,0,3,1
+2026-01-30,Everett Fontaine,Corona Crown,Anaheim Blaze,W,30,15,4,3,15,3
+2026-01-30,Gideon Castillo,Fullerton Flames,Oxnard Orbit,L,29,16,2,6,14,3
+2026-01-30,Gideon Okonkwo,Long Beach Tide,Torrance Forge,L,17,5,2,1,9,1
+2026-01-30,Hector Abbott,Chino Chill,Pasadena Pines,W,12,3,1,2,2,1
+2026-01-30,Hector Dawson,Long Beach Tide,Torrance Forge,L,4,2,2,0,2,0
+2026-01-30,Hector Ellison,Torrance Forge,Long Beach Tide,W,26,22,6,2,13,6
+2026-01-30,Hector Lowry,Fullerton Flames,Oxnard Orbit,L,34,24,4,3,20,1
+2026-01-30,Hector Pruitt,Anaheim Blaze,Corona Crown,L,25,15,3,5,20,3
+2026-01-30,Isaiah Delgado,Irvine Comets,Brea Bolts,W,32,23,11,2,13,6
+2026-01-30,Isaiah Vance,Anaheim Blaze,Corona Crown,L,7,9,1,1,6,2
+2026-01-30,Jalen Delgado,Brea Bolts,Irvine Comets,L,11,5,1,4,8,0
+2026-01-30,Jamal Ibarra,Corona Crown,Anaheim Blaze,W,9,3,0,0,6,3
+2026-01-30,Kendrick Merritt,Torrance Forge,Long Beach Tide,W,32,26,2,3,23,4
+2026-01-30,Kendrick Tran,Pasadena Pines,Chino Chill,L,22,20,2,4,15,7
+2026-01-30,Lamar Fontaine,Oxnard Orbit,Fullerton Flames,W,32,14,3,0,19,2
+2026-01-30,Lamar Kimura,Irvine Comets,Brea Bolts,W,12,8,1,2,6,4
+2026-01-30,Lamar Merritt,Torrance Forge,Long Beach Tide,W,35,16,5,1,14,3
+2026-01-30,Lamar Okoro,Pasadena Pines,Chino Chill,L,29,14,4,3,10,5
+2026-01-30,Luca Banks,Pasadena Pines,Chino Chill,L,24,12,5,2,8,2
+2026-01-30,Luca Delgado,Torrance Forge,Long Beach Tide,W,14,12,0,1,7,1
+2026-01-30,Luca Fontaine,Anaheim Blaze,Corona Crown,L,31,15,5,0,10,2
+2026-01-30,Luca Nakamura,Long Beach Tide,Torrance Forge,L,26,12,2,6,14,3
+2026-01-30,Malik Fontaine,Oxnard Orbit,Fullerton Flames,W,19,19,5,6,13,3
+2026-01-30,Malik Lowry,Corona Crown,Anaheim Blaze,W,14,1,3,3,2,1
+2026-01-30,Malik Okoro,Pasadena Pines,Chino Chill,L,10,2,2,1,6,0
+2026-01-30,Marcus Dawson,Torrance Forge,Long Beach Tide,W,18,8,4,1,7,2
+2026-01-30,Marcus Delgado,Long Beach Tide,Torrance Forge,L,31,23,4,3,19,3
+2026-01-30,Marcus Nakamura,Fullerton Flames,Oxnard Orbit,L,28,7,1,1,7,3
+2026-01-30,Mateo Abbott,Long Beach Tide,Torrance Forge,L,28,19,5,6,9,2
+2026-01-30,Mateo Brooks,Fullerton Flames,Oxnard Orbit,L,9,5,2,6,3,1
+2026-01-30,Mateo Delgado,Oxnard Orbit,Fullerton Flames,W,28,23,5,1,17,4
+2026-01-30,Mateo Navarro,Torrance Forge,Long Beach Tide,W,22,10,1,3,14,2
+2026-01-30,Mateo Pruitt,Chino Chill,Pasadena Pines,W,31,16,5,4,11,4
+2026-01-30,Mateo Ruiz,Torrance Forge,Long Beach Tide,W,19,4,10,1,3,0
+2026-01-30,Noah Merritt,Fullerton Flames,Oxnard Orbit,L,16,7,2,1,5,4
+2026-01-30,Noah Whitaker,Brea Bolts,Irvine Comets,L,27,23,0,9,16,5
+2026-01-30,Nolan Banks,Torrance Forge,Long Beach Tide,W,34,21,10,2,15,2
+2026-01-30,Nolan Hale,Oxnard Orbit,Fullerton Flames,W,13,3,1,0,3,1
+2026-01-30,Omar Banks,Irvine Comets,Brea Bolts,W,30,8,3,4,12,2
+2026-01-30,Rashad Ruiz,Fullerton Flames,Oxnard Orbit,L,10,0,2,0,3,0
+2026-01-30,Rashad Tran,Long Beach Tide,Torrance Forge,L,27,4,6,3,9,0
+2026-01-30,Reggie Nakamura,Chino Chill,Pasadena Pines,W,25,20,1,1,14,5
+2026-01-30,Reggie Pruitt,Oxnard Orbit,Fullerton Flames,W,26,11,4,2,8,3
+2026-01-30,Silas Beaumont,Anaheim Blaze,Corona Crown,L,9,0,1,2,2,0
+2026-01-30,Silas Fontaine,Corona Crown,Anaheim Blaze,W,29,27,9,2,17,6
+2026-01-30,Silas Okonkwo,Corona Crown,Anaheim Blaze,W,8,3,4,1,3,1
+2026-01-30,Silas Whitaker,Fullerton Flames,Oxnard Orbit,L,23,20,9,0,11,5
+2026-01-30,Trevor Hale,Pasadena Pines,Chino Chill,L,15,8,1,0,5,0
+2026-01-30,Trevor Rowe,Corona Crown,Anaheim Blaze,W,26,9,7,0,11,2
+2026-01-30,Tyrell Rowe,Brea Bolts,Irvine Comets,L,33,14,4,4,13,5
+2026-01-30,Xavier Okoro,Oxnard Orbit,Fullerton Flames,W,19,11,1,1,13,4
+2026-01-30,Xavier Pryor,Pasadena Pines,Chino Chill,L,36,19,2,6,17,7
+2026-01-30,Xavier Rowe,Irvine Comets,Brea Bolts,W,10,7,0,2,4,1
+2026-02-02,Andre Pruitt,Irvine Comets,Fullerton Flames,W,33,23,9,4,24,6
+2026-02-02,Brandon Ibarra,Pasadena Pines,Oxnard Orbit,L,13,4,2,2,3,1
+2026-02-02,Brandon Rowe,Oxnard Orbit,Pasadena Pines,W,34,42,8,1,25,8
+2026-02-02,Caleb Hale,Chino Chill,Anaheim Blaze,W,9,1,2,2,4,2
+2026-02-02,Caleb Ibarra,Chino Chill,Anaheim Blaze,W,31,24,1,10,23,7
+2026-02-02,Caleb Mercer,Oxnard Orbit,Pasadena Pines,W,27,24,6,1,19,4
+2026-02-02,Corey Fontaine,Brea Bolts,Torrance Forge,W,9,8,1,1,5,3
+2026-02-02,Corey Hale,Pasadena Pines,Oxnard Orbit,L,34,11,10,0,8,1
+2026-02-02,Corey Sutton,Corona Crown,Long Beach Tide,W,35,42,4,1,29,5
+2026-02-02,Darius Abbott,Irvine Comets,Fullerton Flames,W,34,33,3,4,20,4
+2026-02-02,Darius Delgado,Corona Crown,Long Beach Tide,W,25,15,3,0,14,4
+2026-02-02,Darius Lowry,Irvine Comets,Fullerton Flames,W,35,25,5,5,26,7
+2026-02-02,Darius Tran,Anaheim Blaze,Chino Chill,L,22,13,3,2,12,4
+2026-02-02,Devin Navarro,Anaheim Blaze,Chino Chill,L,32,15,9,2,14,3
+2026-02-02,Devin Pruitt,Chino Chill,Anaheim Blaze,W,32,23,7,5,14,4
+2026-02-02,Devin Rowe,Brea Bolts,Torrance Forge,W,27,27,4,1,15,4
+2026-02-02,Dominic Okonkwo,Chino Chill,Anaheim Blaze,W,16,4,4,0,5,2
+2026-02-02,Dominic Pryor,Anaheim Blaze,Chino Chill,L,27,18,5,1,16,4
+2026-02-02,Dominic Rowe,Fullerton Flames,Irvine Comets,L,31,23,0,8,17,2
+2026-02-02,Dominic Sutton,Long Beach Tide,Corona Crown,L,34,16,8,3,11,5
+2026-02-02,Elijah Banks,Brea Bolts,Torrance Forge,W,29,19,1,3,17,5
+2026-02-02,Elijah Nakamura,Irvine Comets,Fullerton Flames,W,19,9,7,2,11,1
+2026-02-02,Elijah Sutton,Anaheim Blaze,Chino Chill,L,8,10,4,1,5,5
+2026-02-02,Everett Brooks,Chino Chill,Anaheim Blaze,W,37,32,2,5,27,3
+2026-02-02,Everett Fontaine,Corona Crown,Long Beach Tide,W,31,8,2,3,10,4
+2026-02-02,Gideon Castillo,Fullerton Flames,Irvine Comets,L,29,17,3,3,14,2
+2026-02-02,Gideon Okonkwo,Long Beach Tide,Corona Crown,L,13,0,0,6,2,0
+2026-02-02,Gideon Vance,Brea Bolts,Torrance Forge,W,18,8,0,1,8,4
+2026-02-02,Hector Abbott,Chino Chill,Anaheim Blaze,W,17,11,3,0,5,4
+2026-02-02,Hector Dawson,Long Beach Tide,Corona Crown,L,14,9,2,0,5,4
+2026-02-02,Hector Ellison,Torrance Forge,Brea Bolts,L,26,22,3,1,14,2
+2026-02-02,Hector Lowry,Fullerton Flames,Irvine Comets,L,27,19,3,0,14,3
+2026-02-02,Hector Pruitt,Anaheim Blaze,Chino Chill,L,25,9,2,6,10,0
+2026-02-02,Isaiah Delgado,Irvine Comets,Fullerton Flames,W,31,19,14,1,12,2
+2026-02-02,Isaiah Vance,Anaheim Blaze,Chino Chill,L,17,8,4,2,7,1
+2026-02-02,Jalen Delgado,Brea Bolts,Torrance Forge,W,12,10,2,2,8,1
+2026-02-02,Jamal Ibarra,Corona Crown,Long Beach Tide,W,11,9,0,1,9,2
+2026-02-02,Kendrick Merritt,Torrance Forge,Brea Bolts,L,26,10,2,9,14,4
+2026-02-02,Kendrick Tran,Pasadena Pines,Oxnard Orbit,L,27,22,2,3,16,2
+2026-02-02,Lamar Kimura,Irvine Comets,Fullerton Flames,W,14,4,1,2,4,0
+2026-02-02,Lamar Merritt,Torrance Forge,Brea Bolts,L,27,15,6,3,18,6
+2026-02-02,Lamar Okoro,Pasadena Pines,Oxnard Orbit,L,27,15,4,0,13,2
+2026-02-02,Luca Banks,Pasadena Pines,Oxnard Orbit,L,27,19,3,1,9,3
+2026-02-02,Luca Delgado,Torrance Forge,Brea Bolts,L,22,5,1,6,10,2
+2026-02-02,Luca Fontaine,Anaheim Blaze,Chino Chill,L,30,13,5,1,8,1
+2026-02-02,Luca Nakamura,Long Beach Tide,Corona Crown,L,31,17,3,5,16,6
+2026-02-02,Malik Fontaine,Oxnard Orbit,Pasadena Pines,W,16,11,2,0,9,2
+2026-02-02,Malik Lowry,Corona Crown,Long Beach Tide,W,12,5,2,2,4,1
+2026-02-02,Malik Okoro,Pasadena Pines,Oxnard Orbit,L,16,10,1,4,9,3
+2026-02-02,Marcus Dawson,Torrance Forge,Brea Bolts,L,8,2,2,1,2,0
+2026-02-02,Marcus Delgado,Long Beach Tide,Corona Crown,L,31,24,0,4,16,1
+2026-02-02,Marcus Nakamura,Fullerton Flames,Irvine Comets,L,35,14,6,4,18,3
+2026-02-02,Mateo Brooks,Fullerton Flames,Irvine Comets,L,12,10,0,1,6,1
+2026-02-02,Mateo Delgado,Oxnard Orbit,Pasadena Pines,W,33,31,3,9,20,6
+2026-02-02,Mateo Navarro,Torrance Forge,Brea Bolts,L,31,20,5,2,15,4
+2026-02-02,Mateo Pruitt,Chino Chill,Anaheim Blaze,W,27,13,8,2,12,4
+2026-02-02,Mateo Ruiz,Torrance Forge,Brea Bolts,L,11,11,6,0,5,0
+2026-02-02,Noah Merritt,Fullerton Flames,Irvine Comets,L,16,6,6,1,5,0
+2026-02-02,Noah Whitaker,Brea Bolts,Torrance Forge,W,30,21,3,8,20,1
+2026-02-02,Nolan Banks,Torrance Forge,Brea Bolts,L,27,20,11,1,13,2
+2026-02-02,Nolan Hale,Oxnard Orbit,Pasadena Pines,W,8,7,6,1,6,1
+2026-02-02,Rashad Ruiz,Fullerton Flames,Irvine Comets,L,17,12,3,1,7,2
+2026-02-02,Rashad Tran,Long Beach Tide,Corona Crown,L,26,22,2,3,16,3
+2026-02-02,Reggie Nakamura,Chino Chill,Anaheim Blaze,W,25,30,2,3,23,4
+2026-02-02,Reggie Pruitt,Oxnard Orbit,Pasadena Pines,W,28,20,7,1,12,6
+2026-02-02,Silas Beaumont,Anaheim Blaze,Chino Chill,L,15,0,1,5,3,0
+2026-02-02,Silas Ellison,Brea Bolts,Torrance Forge,W,25,14,4,2,8,4
+2026-02-02,Silas Fontaine,Corona Crown,Long Beach Tide,W,23,15,5,3,13,4
+2026-02-02,Silas Okonkwo,Corona Crown,Long Beach Tide,W,14,13,6,1,11,1
+2026-02-02,Silas Whitaker,Fullerton Flames,Irvine Comets,L,33,13,6,2,11,3
+2026-02-02,Trevor Hale,Pasadena Pines,Oxnard Orbit,L,13,6,5,1,3,0
+2026-02-02,Tyrell Rowe,Brea Bolts,Torrance Forge,W,25,13,11,3,14,6
+2026-02-02,Xavier Okoro,Oxnard Orbit,Pasadena Pines,W,17,7,2,7,7,0
+2026-02-02,Xavier Pryor,Pasadena Pines,Oxnard Orbit,L,26,5,3,5,18,2
+2026-02-02,Xavier Rowe,Irvine Comets,Fullerton Flames,W,15,10,0,2,8,2
+2026-02-05,Andre Beaumont,Long Beach Tide,Brea Bolts,W,13,13,0,2,12,2
+2026-02-05,Andre Pruitt,Irvine Comets,Pasadena Pines,L,34,22,9,1,19,6
+2026-02-05,Brandon Ibarra,Pasadena Pines,Irvine Comets,W,15,17,4,0,8,5
+2026-02-05,Brandon Rowe,Oxnard Orbit,Anaheim Blaze,W,32,23,10,0,17,5
+2026-02-05,Caleb Hale,Chino Chill,Corona Crown,W,21,8,6,4,10,3
+2026-02-05,Caleb Ibarra,Chino Chill,Corona Crown,W,34,28,4,6,24,10
+2026-02-05,Caleb Mercer,Oxnard Orbit,Anaheim Blaze,W,31,15,5,2,18,3
+2026-02-05,Corey Fontaine,Brea Bolts,Long Beach Tide,L,14,7,4,0,4,0
+2026-02-05,Corey Sutton,Corona Crown,Chino Chill,L,31,21,5,6,22,8
+2026-02-05,Darius Abbott,Irvine Comets,Pasadena Pines,L,32,24,2,1,16,3
+2026-02-05,Darius Delgado,Corona Crown,Chino Chill,L,24,12,5,3,9,6
+2026-02-05,Darius Lowry,Irvine Comets,Pasadena Pines,L,31,12,2,3,11,1
+2026-02-05,Darius Tran,Anaheim Blaze,Oxnard Orbit,L,24,10,1,2,10,1
+2026-02-05,Devin Navarro,Anaheim Blaze,Oxnard Orbit,L,33,21,7,5,20,1
+2026-02-05,Devin Pruitt,Chino Chill,Corona Crown,W,31,14,10,0,13,2
+2026-02-05,Devin Rowe,Brea Bolts,Long Beach Tide,L,35,18,10,1,20,1
+2026-02-05,Dominic Okonkwo,Chino Chill,Corona Crown,W,17,14,2,2,8,1
+2026-02-05,Dominic Pryor,Anaheim Blaze,Oxnard Orbit,L,27,15,3,2,12,2
+2026-02-05,Dominic Rowe,Fullerton Flames,Torrance Forge,W,26,17,2,6,16,5
+2026-02-05,Dominic Sutton,Long Beach Tide,Brea Bolts,W,35,31,8,6,21,10
+2026-02-05,Elijah Banks,Brea Bolts,Long Beach Tide,L,27,20,4,5,22,6
+2026-02-05,Elijah Nakamura,Irvine Comets,Pasadena Pines,L,11,3,5,1,3,1
+2026-02-05,Elijah Sutton,Anaheim Blaze,Oxnard Orbit,L,21,6,7,1,5,0
+2026-02-05,Everett Brooks,Chino Chill,Corona Crown,W,30,15,3,4,15,7
+2026-02-05,Everett Fontaine,Corona Crown,Chino Chill,L,34,24,5,7,20,5
+2026-02-05,Gideon Castillo,Fullerton Flames,Torrance Forge,W,33,9,1,2,16,2
+2026-02-05,Gideon Okonkwo,Long Beach Tide,Brea Bolts,W,15,3,4,1,5,1
+2026-02-05,Gideon Vance,Brea Bolts,Long Beach Tide,L,18,14,3,3,8,3
+2026-02-05,Hector Abbott,Chino Chill,Corona Crown,W,20,16,5,2,7,5
+2026-02-05,Hector Ellison,Torrance Forge,Fullerton Flames,L,30,6,15,2,8,2
+2026-02-05,Hector Lowry,Fullerton Flames,Torrance Forge,W,25,29,8,3,16,8
+2026-02-05,Hector Pruitt,Anaheim Blaze,Oxnard Orbit,L,33,29,1,8,19,5
+2026-02-05,Isaiah Delgado,Irvine Comets,Pasadena Pines,L,28,26,7,1,14,6
+2026-02-05,Isaiah Vance,Anaheim Blaze,Oxnard Orbit,L,13,1,1,2,1,1
+2026-02-05,Jalen Delgado,Brea Bolts,Long Beach Tide,L,9,0,0,1,3,0
+2026-02-05,Jamal Ibarra,Corona Crown,Chino Chill,L,15,3,1,8,6,1
+2026-02-05,Kendrick Tran,Pasadena Pines,Irvine Comets,W,31,20,5,4,17,3
+2026-02-05,Lamar Fontaine,Oxnard Orbit,Anaheim Blaze,W,32,18,3,3,18,1
+2026-02-05,Lamar Kimura,Irvine Comets,Pasadena Pines,L,10,5,5,0,3,1
+2026-02-05,Lamar Merritt,Torrance Forge,Fullerton Flames,L,25,8,6,3,12,0
+2026-02-05,Lamar Okoro,Pasadena Pines,Irvine Comets,W,34,28,10,1,16,5
+2026-02-05,Luca Banks,Pasadena Pines,Irvine Comets,W,28,17,3,1,10,4
+2026-02-05,Luca Delgado,Torrance Forge,Fullerton Flames,L,23,8,3,10,10,1
+2026-02-05,Luca Fontaine,Anaheim Blaze,Oxnard Orbit,L,26,3,6,3,5,2
+2026-02-05,Luca Nakamura,Long Beach Tide,Brea Bolts,W,29,13,7,3,15,3
+2026-02-05,Malik Fontaine,Oxnard Orbit,Anaheim Blaze,W,13,6,1,0,6,0
+2026-02-05,Malik Lowry,Corona Crown,Chino Chill,L,20,7,5,0,5,4
+2026-02-05,Malik Okoro,Pasadena Pines,Irvine Comets,W,12,10,0,3,7,4
+2026-02-05,Marcus Dawson,Torrance Forge,Fullerton Flames,L,22,10,5,1,6,3
+2026-02-05,Marcus Delgado,Long Beach Tide,Brea Bolts,W,29,15,1,2,17,2
+2026-02-05,Marcus Nakamura,Fullerton Flames,Torrance Forge,W,35,25,5,2,11,4
+2026-02-05,Mateo Abbott,Long Beach Tide,Brea Bolts,W,27,26,2,2,10,4
+2026-02-05,Mateo Brooks,Fullerton Flames,Torrance Forge,W,11,2,1,3,4,2
+2026-02-05,Mateo Delgado,Oxnard Orbit,Anaheim Blaze,W,24,19,1,5,13,1
+2026-02-05,Mateo Navarro,Torrance Forge,Fullerton Flames,L,33,12,3,2,10,1
+2026-02-05,Mateo Pruitt,Chino Chill,Corona Crown,W,26,13,6,1,12,5
+2026-02-05,Mateo Ruiz,Torrance Forge,Fullerton Flames,L,22,11,8,1,6,1
+2026-02-05,Noah Merritt,Fullerton Flames,Torrance Forge,W,11,15,0,0,7,1
+2026-02-05,Noah Whitaker,Brea Bolts,Long Beach Tide,L,35,10,5,7,15,2
+2026-02-05,Nolan Banks,Torrance Forge,Fullerton Flames,L,31,11,8,3,11,3
+2026-02-05,Nolan Hale,Oxnard Orbit,Anaheim Blaze,W,18,9,3,1,8,1
+2026-02-05,Omar Banks,Irvine Comets,Pasadena Pines,L,24,8,2,5,12,3
+2026-02-05,Rashad Ruiz,Fullerton Flames,Torrance Forge,W,6,0,0,0,3,0
+2026-02-05,Rashad Tran,Long Beach Tide,Brea Bolts,W,33,29,7,2,18,7
+2026-02-05,Reggie Nakamura,Chino Chill,Corona Crown,W,30,37,3,1,29,9
+2026-02-05,Reggie Pruitt,Oxnard Orbit,Anaheim Blaze,W,31,14,3,2,11,2
+2026-02-05,Silas Beaumont,Anaheim Blaze,Oxnard Orbit,L,9,8,0,4,7,0
+2026-02-05,Silas Ellison,Brea Bolts,Long Beach Tide,L,33,17,10,1,15,1
+2026-02-05,Silas Fontaine,Corona Crown,Chino Chill,L,25,16,7,3,9,1
+2026-02-05,Silas Okonkwo,Corona Crown,Chino Chill,L,11,14,4,1,9,4
+2026-02-05,Silas Whitaker,Fullerton Flames,Torrance Forge,W,31,18,7,1,12,7
+2026-02-05,Trevor Hale,Pasadena Pines,Irvine Comets,W,14,8,3,0,5,2
+2026-02-05,Trevor Rowe,Corona Crown,Chino Chill,L,30,22,5,1,17,4
+2026-02-05,Tyrell Rowe,Brea Bolts,Long Beach Tide,L,32,16,10,2,16,4
+2026-02-05,Xavier Okoro,Oxnard Orbit,Anaheim Blaze,W,10,15,0,0,8,4
+2026-02-05,Xavier Pryor,Pasadena Pines,Irvine Comets,W,29,17,2,4,12,5
+2026-02-05,Xavier Rowe,Irvine Comets,Pasadena Pines,L,13,10,0,5,7,2
+2026-02-08,Andre Beaumont,Long Beach Tide,Chino Chill,L,11,7,3,2,7,4
+2026-02-08,Andre Pruitt,Irvine Comets,Anaheim Blaze,W,29,18,4,2,17,3
+2026-02-08,Brandon Ibarra,Pasadena Pines,Torrance Forge,W,16,12,2,1,12,2
+2026-02-08,Brandon Rowe,Oxnard Orbit,Corona Crown,L,28,17,4,0,9,6
+2026-02-08,Caleb Hale,Chino Chill,Long Beach Tide,W,14,10,0,3,6,4
+2026-02-08,Caleb Ibarra,Chino Chill,Long Beach Tide,W,39,24,1,10,25,1
+2026-02-08,Caleb Mercer,Oxnard Orbit,Corona Crown,L,34,7,5,4,11,1
+2026-02-08,Corey Fontaine,Brea Bolts,Fullerton Flames,W,11,5,2,0,4,1
+2026-02-08,Corey Hale,Pasadena Pines,Torrance Forge,W,33,14,8,1,11,2
+2026-02-08,Corey Sutton,Corona Crown,Oxnard Orbit,W,31,16,3,0,13,3
+2026-02-08,Darius Abbott,Irvine Comets,Anaheim Blaze,W,34,24,10,2,20,6
+2026-02-08,Darius Delgado,Corona Crown,Oxnard Orbit,W,28,28,4,2,17,3
+2026-02-08,Darius Lowry,Irvine Comets,Anaheim Blaze,W,29,16,2,6,20,4
+2026-02-08,Darius Tran,Anaheim Blaze,Irvine Comets,L,27,16,2,8,12,6
+2026-02-08,Devin Navarro,Anaheim Blaze,Irvine Comets,L,36,17,8,2,18,3
+2026-02-08,Devin Pruitt,Chino Chill,Long Beach Tide,W,29,19,2,0,14,4
+2026-02-08,Devin Rowe,Brea Bolts,Fullerton Flames,W,34,23,11,1,10,8
+2026-02-08,Dominic Okonkwo,Chino Chill,Long Beach Tide,W,17,6,3,0,5,1
+2026-02-08,Dominic Pryor,Anaheim Blaze,Irvine Comets,L,38,31,12,6,22,7
+2026-02-08,Dominic Rowe,Fullerton Flames,Brea Bolts,L,35,18,2,5,18,1
+2026-02-08,Dominic Sutton,Long Beach Tide,Chino Chill,L,28,16,7,0,11,6
+2026-02-08,Elijah Nakamura,Irvine Comets,Anaheim Blaze,W,18,16,5,1,8,7
+2026-02-08,Elijah Sutton,Anaheim Blaze,Irvine Comets,L,16,7,5,0,5,1
+2026-02-08,Everett Brooks,Chino Chill,Long Beach Tide,W,29,14,3,1,9,3
+2026-02-08,Everett Fontaine,Corona Crown,Oxnard Orbit,W,36,10,0,9,11,3
+2026-02-08,Gideon Castillo,Fullerton Flames,Brea Bolts,L,27,11,1,4,13,5
+2026-02-08,Gideon Okonkwo,Long Beach Tide,Chino Chill,L,19,17,2,7,16,6
+2026-02-08,Gideon Vance,Brea Bolts,Fullerton Flames,W,14,18,1,2,15,3
+2026-02-08,Hector Abbott,Chino Chill,Long Beach Tide,W,14,6,1,1,5,0
+2026-02-08,Hector Dawson,Long Beach Tide,Chino Chill,L,8,0,1,1,1,0
+2026-02-08,Hector Ellison,Torrance Forge,Pasadena Pines,L,31,10,9,2,11,6
+2026-02-08,Hector Lowry,Fullerton Flames,Brea Bolts,L,35,21,9,2,16,3
+2026-02-08,Hector Pruitt,Anaheim Blaze,Irvine Comets,L,28,12,3,10,10,1
+2026-02-08,Isaiah Delgado,Irvine Comets,Anaheim Blaze,W,31,18,6,2,11,5
+2026-02-08,Isaiah Vance,Anaheim Blaze,Irvine Comets,L,13,11,0,0,10,2
+2026-02-08,Jalen Delgado,Brea Bolts,Fullerton Flames,W,12,0,0,3,6,0
+2026-02-08,Jamal Ibarra,Corona Crown,Oxnard Orbit,W,16,7,3,1,10,3
+2026-02-08,Kendrick Merritt,Torrance Forge,Pasadena Pines,L,27,9,4,6,11,1
+2026-02-08,Kendrick Tran,Pasadena Pines,Torrance Forge,W,25,23,2,2,14,2
+2026-02-08,Lamar Fontaine,Oxnard Orbit,Corona Crown,L,34,14,3,2,11,1
+2026-02-08,Lamar Kimura,Irvine Comets,Anaheim Blaze,W,14,8,3,0,6,1
+2026-02-08,Lamar Merritt,Torrance Forge,Pasadena Pines,L,29,35,5,2,18,5
+2026-02-08,Lamar Okoro,Pasadena Pines,Torrance Forge,W,24,10,3,3,8,2
+2026-02-08,Luca Banks,Pasadena Pines,Torrance Forge,W,28,18,5,2,16,5
+2026-02-08,Luca Delgado,Torrance Forge,Pasadena Pines,L,11,0,1,2,2,0
+2026-02-08,Luca Fontaine,Anaheim Blaze,Irvine Comets,L,35,12,5,3,12,0
+2026-02-08,Luca Nakamura,Long Beach Tide,Chino Chill,L,30,16,2,11,14,5
+2026-02-08,Malik Fontaine,Oxnard Orbit,Corona Crown,L,10,4,3,2,6,2
+2026-02-08,Malik Lowry,Corona Crown,Oxnard Orbit,W,20,8,2,1,9,4
+2026-02-08,Malik Okoro,Pasadena Pines,Torrance Forge,W,13,8,2,8,5,3
+2026-02-08,Marcus Dawson,Torrance Forge,Pasadena Pines,L,10,1,0,0,1,1
+2026-02-08,Marcus Delgado,Long Beach Tide,Chino Chill,L,27,13,3,3,21,5
+2026-02-08,Marcus Nakamura,Fullerton Flames,Brea Bolts,L,27,7,10,2,10,3
+2026-02-08,Mateo Abbott,Long Beach Tide,Chino Chill,L,29,10,2,2,12,4
+2026-02-08,Mateo Brooks,Fullerton Flames,Brea Bolts,L,22,7,3,1,10,1
+2026-02-08,Mateo Delgado,Oxnard Orbit,Corona Crown,L,28,34,3,5,24,4
+2026-02-08,Mateo Navarro,Torrance Forge,Pasadena Pines,L,33,20,4,3,18,1
+2026-02-08,Mateo Pruitt,Chino Chill,Long Beach Tide,W,30,26,6,1,16,5
+2026-02-08,Mateo Ruiz,Torrance Forge,Pasadena Pines,L,15,5,6,0,2,1
+2026-02-08,Noah Merritt,Fullerton Flames,Brea Bolts,L,7,2,1,0,3,1
+2026-02-08,Noah Whitaker,Brea Bolts,Fullerton Flames,W,29,18,2,2,13,1
+2026-02-08,Nolan Banks,Torrance Forge,Pasadena Pines,L,37,20,10,1,16,3
+2026-02-08,Omar Banks,Irvine Comets,Anaheim Blaze,W,28,14,4,6,11,0
+2026-02-08,Rashad Ruiz,Fullerton Flames,Brea Bolts,L,8,2,1,0,1,0
+2026-02-08,Rashad Tran,Long Beach Tide,Chino Chill,L,32,20,7,2,16,2
+2026-02-08,Reggie Nakamura,Chino Chill,Long Beach Tide,W,30,29,4,4,22,5
+2026-02-08,Reggie Pruitt,Oxnard Orbit,Corona Crown,L,32,16,1,3,11,7
+2026-02-08,Silas Beaumont,Anaheim Blaze,Irvine Comets,L,16,8,1,4,11,2
+2026-02-08,Silas Ellison,Brea Bolts,Fullerton Flames,W,21,10,5,1,10,2
+2026-02-08,Silas Fontaine,Corona Crown,Oxnard Orbit,W,28,9,5,2,5,1
+2026-02-08,Silas Okonkwo,Corona Crown,Oxnard Orbit,W,15,9,1,1,7,1
+2026-02-08,Silas Whitaker,Fullerton Flames,Brea Bolts,L,37,17,11,1,15,2
+2026-02-08,Trevor Hale,Pasadena Pines,Torrance Forge,W,14,0,3,0,0,0
+2026-02-08,Trevor Rowe,Corona Crown,Oxnard Orbit,W,35,34,5,4,24,6
+2026-02-08,Tyrell Rowe,Brea Bolts,Fullerton Flames,W,31,21,7,3,17,3
+2026-02-08,Xavier Okoro,Oxnard Orbit,Corona Crown,L,12,7,0,4,3,3
+2026-02-08,Xavier Pryor,Pasadena Pines,Torrance Forge,W,29,36,0,6,28,4
+2026-02-08,Xavier Rowe,Irvine Comets,Anaheim Blaze,W,16,4,1,7,5,0
+2026-02-11,Andre Beaumont,Long Beach Tide,Fullerton Flames,L,12,4,2,2,5,0
+2026-02-11,Andre Pruitt,Irvine Comets,Corona Crown,L,33,12,5,2,10,2
+2026-02-11,Brandon Ibarra,Pasadena Pines,Brea Bolts,W,14,14,0,1,7,1
+2026-02-11,Brandon Rowe,Oxnard Orbit,Chino Chill,W,32,28,7,5,17,5
+2026-02-11,Caleb Hale,Chino Chill,Oxnard Orbit,L,21,14,0,6,13,5
+2026-02-11,Caleb Ibarra,Chino Chill,Oxnard Orbit,L,28,9,3,8,15,4
+2026-02-11,Caleb Mercer,Oxnard Orbit,Chino Chill,W,30,20,9,1,11,0
+2026-02-11,Corey Fontaine,Brea Bolts,Pasadena Pines,L,22,8,4,1,10,0
+2026-02-11,Corey Hale,Pasadena Pines,Brea Bolts,W,24,9,6,0,11,2
+2026-02-11,Corey Sutton,Corona Crown,Irvine Comets,W,33,26,2,2,17,6
+2026-02-11,Darius Delgado,Corona Crown,Irvine Comets,W,34,35,7,3,21,5
+2026-02-11,Darius Lowry,Irvine Comets,Corona Crown,L,35,32,2,3,24,10
+2026-02-11,Darius Tran,Anaheim Blaze,Torrance Forge,W,29,17,8,2,18,2
+2026-02-11,Devin Navarro,Anaheim Blaze,Torrance Forge,W,32,11,6,1,10,2
+2026-02-11,Devin Pruitt,Chino Chill,Oxnard Orbit,L,25,18,3,2,9,3
+2026-02-11,Devin Rowe,Brea Bolts,Pasadena Pines,L,35,19,4,1,15,7
+2026-02-11,Dominic Pryor,Anaheim Blaze,Torrance Forge,W,25,20,6,3,18,5
+2026-02-11,Dominic Rowe,Fullerton Flames,Long Beach Tide,W,28,24,3,7,17,5
+2026-02-11,Dominic Sutton,Long Beach Tide,Fullerton Flames,L,32,15,8,3,11,4
+2026-02-11,Elijah Banks,Brea Bolts,Pasadena Pines,L,32,27,4,3,24,4
+2026-02-11,Elijah Nakamura,Irvine Comets,Corona Crown,L,12,0,4,2,1,0
+2026-02-11,Elijah Sutton,Anaheim Blaze,Torrance Forge,W,16,8,3,0,3,2
+2026-02-11,Everett Brooks,Chino Chill,Oxnard Orbit,L,30,12,2,3,17,3
+2026-02-11,Everett Fontaine,Corona Crown,Irvine Comets,W,25,14,2,6,14,4
+2026-02-11,Gideon Castillo,Fullerton Flames,Long Beach Tide,W,29,34,1,5,21,9
+2026-02-11,Gideon Okonkwo,Long Beach Tide,Fullerton Flames,L,10,4,3,2,4,2
+2026-02-11,Gideon Vance,Brea Bolts,Pasadena Pines,L,12,8,3,2,8,0
+2026-02-11,Hector Abbott,Chino Chill,Oxnard Orbit,L,11,8,3,0,4,3
+2026-02-11,Hector Dawson,Long Beach Tide,Fullerton Flames,L,16,2,6,0,5,0
+2026-02-11,Hector Ellison,Torrance Forge,Anaheim Blaze,L,27,14,7,3,13,6
+2026-02-11,Hector Lowry,Fullerton Flames,Long Beach Tide,W,32,12,6,1,9,1
+2026-02-11,Hector Pruitt,Anaheim Blaze,Torrance Forge,W,30,18,3,5,11,5
+2026-02-11,Isaiah Vance,Anaheim Blaze,Torrance Forge,W,17,8,1,2,9,2
+2026-02-11,Jalen Delgado,Brea Bolts,Pasadena Pines,L,11,12,2,2,8,5
+2026-02-11,Jamal Ibarra,Corona Crown,Irvine Comets,W,15,12,0,1,10,3
+2026-02-11,Kendrick Merritt,Torrance Forge,Anaheim Blaze,L,33,11,2,7,14,1
+2026-02-11,Kendrick Tran,Pasadena Pines,Brea Bolts,W,26,16,3,2,14,5
+2026-02-11,Lamar Fontaine,Oxnard Orbit,Chino Chill,W,32,15,3,2,17,6
+2026-02-11,Lamar Kimura,Irvine Comets,Corona Crown,L,21,14,5,2,12,2
+2026-02-11,Lamar Merritt,Torrance Forge,Anaheim Blaze,L,30,24,3,3,18,6
+2026-02-11,Lamar Okoro,Pasadena Pines,Brea Bolts,W,35,24,10,3,20,4
+2026-02-11,Luca Banks,Pasadena Pines,Brea Bolts,W,30,30,5,5,21,4
+2026-02-11,Luca Fontaine,Anaheim Blaze,Torrance Forge,W,28,14,8,2,10,1
+2026-02-11,Luca Nakamura,Long Beach Tide,Fullerton Flames,L,37,29,3,8,17,2
+2026-02-11,Malik Fontaine,Oxnard Orbit,Chino Chill,W,17,11,2,2,9,2
+2026-02-11,Malik Lowry,Corona Crown,Irvine Comets,W,17,3,3,4,3,0
+2026-02-11,Malik Okoro,Pasadena Pines,Brea Bolts,W,14,14,2,4,8,1
+2026-02-11,Marcus Dawson,Torrance Forge,Anaheim Blaze,L,10,3,3,1,8,1
+2026-02-11,Marcus Delgado,Long Beach Tide,Fullerton Flames,L,24,17,2,4,20,1
+2026-02-11,Marcus Nakamura,Fullerton Flames,Long Beach Tide,W,31,29,3,2,20,4
+2026-02-11,Mateo Abbott,Long Beach Tide,Fullerton Flames,L,27,16,2,2,13,5
+2026-02-11,Mateo Delgado,Oxnard Orbit,Chino Chill,W,35,18,1,8,14,2
+2026-02-11,Mateo Navarro,Torrance Forge,Anaheim Blaze,L,32,11,5,0,9,2
+2026-02-11,Mateo Pruitt,Chino Chill,Oxnard Orbit,L,29,7,8,8,8,1
+2026-02-11,Mateo Ruiz,Torrance Forge,Anaheim Blaze,L,9,1,2,0,3,1
+2026-02-11,Noah Merritt,Fullerton Flames,Long Beach Tide,W,7,0,0,0,1,0
+2026-02-11,Noah Whitaker,Brea Bolts,Pasadena Pines,L,31,36,3,3,24,7
+2026-02-11,Nolan Banks,Torrance Forge,Anaheim Blaze,L,27,14,10,1,12,1
+2026-02-11,Omar Banks,Irvine Comets,Corona Crown,L,28,25,1,6,17,2
+2026-02-11,Rashad Ruiz,Fullerton Flames,Long Beach Tide,W,16,9,1,2,9,3
+2026-02-11,Rashad Tran,Long Beach Tide,Fullerton Flames,L,27,16,9,3,14,3
+2026-02-11,Reggie Nakamura,Chino Chill,Oxnard Orbit,L,32,27,3,2,16,3
+2026-02-11,Reggie Pruitt,Oxnard Orbit,Chino Chill,W,26,17,4,2,13,5
+2026-02-11,Silas Beaumont,Anaheim Blaze,Torrance Forge,W,12,2,1,0,8,1
+2026-02-11,Silas Fontaine,Corona Crown,Irvine Comets,W,35,25,,7,12,3
+2026-02-11,Silas Whitaker,Fullerton Flames,Long Beach Tide,W,28,12,11,0,6,2
+2026-02-11,Trevor Hale,Pasadena Pines,Brea Bolts,W,10,14,1,0,7,1
+2026-02-11,Trevor Rowe,Corona Crown,Irvine Comets,W,33,5,11,3,9,1
+2026-02-11,Tyrell Rowe,Brea Bolts,Pasadena Pines,L,29,11,6,3,12,2
+2026-02-11,Xavier Okoro,Oxnard Orbit,Chino Chill,W,11,4,2,3,5,2
+2026-02-11,Xavier Pryor,Pasadena Pines,Brea Bolts,W,32,15,2,11,11,2
+2026-02-11,Xavier Rowe,Irvine Comets,Corona Crown,L,16,3,0,1,8,1
+2026-02-14,Andre Beaumont,Long Beach Tide,Oxnard Orbit,L,14,12,2,0,7,4
+2026-02-14,Andre Pruitt,Irvine Comets,Chino Chill,W,23,6,6,0,7,0
+2026-02-14,Brandon Ibarra,Pasadena Pines,Fullerton Flames,L,21,13,2,4,8,1
+2026-02-14,Brandon Rowe,Oxnard Orbit,Long Beach Tide,W,28,10,7,4,9,0
+2026-02-14,Caleb Hale,Chino Chill,Irvine Comets,L,15,3,1,6,3,1
+2026-02-14,Caleb Ibarra,Chino Chill,Irvine Comets,L,32,13,1,8,15,5
+2026-02-14,Corey Fontaine,Brea Bolts,Anaheim Blaze,L,11,11,4,3,5,4
+2026-02-14,Corey Hale,Pasadena Pines,Fullerton Flames,L,34,18,12,1,12,7
+2026-02-14,Corey Sutton,Corona Crown,Torrance Forge,W,36,31,5,6,22,6
+2026-02-14,Darius Abbott,Irvine Comets,Chino Chill,W,31,12,5,4,15,8
+2026-02-14,Darius Delgado,Corona Crown,Torrance Forge,W,33,32,4,1,24,6
+2026-02-14,Darius Lowry,Irvine Comets,Chino Chill,W,35,28,4,5,23,5
+2026-02-14,Darius Tran,Anaheim Blaze,Brea Bolts,W,29,20,2,2,21,6
+2026-02-14,Devin Navarro,Anaheim Blaze,Brea Bolts,W,31,29,7,2,20,6
+2026-02-14,Devin Pruitt,Chino Chill,Irvine Comets,L,35,19,10,1,15,4
+2026-02-14,Devin Rowe,Brea Bolts,Anaheim Blaze,L,33,18,8,3,16,9
+2026-02-14,Dominic Okonkwo,Chino Chill,Irvine Comets,L,9,2,1,1,3,0
+2026-02-14,Dominic Pryor,Anaheim Blaze,Brea Bolts,W,24,15,2,3,11,2
+2026-02-14,Dominic Rowe,Fullerton Flames,Pasadena Pines,W,30,30,3,15,17,6
+2026-02-14,Elijah Banks,Brea Bolts,Anaheim Blaze,L,28,6,6,1,15,1
+2026-02-14,Elijah Nakamura,Irvine Comets,Chino Chill,W,20,21,6,2,11,6
+2026-02-14,Elijah Sutton,Anaheim Blaze,Brea Bolts,W,20,14,3,1,6,2
+2026-02-14,Everett Brooks,Chino Chill,Irvine Comets,L,28,29,4,2,19,3
+2026-02-14,Everett Fontaine,Corona Crown,Torrance Forge,W,26,18,2,3,18,2
+2026-02-14,Gideon Castillo,Fullerton Flames,Pasadena Pines,W,28,30,3,1,20,3
+2026-02-14,Gideon Vance,Brea Bolts,Anaheim Blaze,L,14,15,2,0,8,0
+2026-02-14,Hector Abbott,Chino Chill,Irvine Comets,L,13,9,4,0,4,1
+2026-02-14,Hector Dawson,Long Beach Tide,Oxnard Orbit,L,17,7,6,2,5,1
+2026-02-14,Hector Ellison,Torrance Forge,Corona Crown,L,25,23,5,1,19,4
+2026-02-14,Hector Lowry,Fullerton Flames,Pasadena Pines,W,31,19,6,2,16,3
+2026-02-14,Hector Pruitt,Anaheim Blaze,Brea Bolts,W,28,7,6,11,14,2
+2026-02-14,Isaiah Delgado,Irvine Comets,Chino Chill,W,32,18,5,3,13,4
+2026-02-14,Isaiah Vance,Anaheim Blaze,Brea Bolts,W,14,6,0,2,6,2
+2026-02-14,Jalen Delgado,Brea Bolts,Anaheim Blaze,L,8,9,3,3,6,0
+2026-02-14,Jamal Ibarra,Corona Crown,Torrance Forge,W,16,8,1,4,17,2
+2026-02-14,Kendrick Merritt,Torrance Forge,Corona Crown,L,25,15,2,3,12,2
+2026-02-14,Kendrick Tran,Pasadena Pines,Fullerton Flames,L,33,30,1,8,20,7
+2026-02-14,Lamar Fontaine,Oxnard Orbit,Long Beach Tide,W,30,14,1,5,17,2
+2026-02-14,Lamar Kimura,Irvine Comets,Chino Chill,W,23,18,3,3,17,4
+2026-02-14,Lamar Merritt,Torrance Forge,Corona Crown,L,29,20,3,4,13,4
+2026-02-14,Lamar Okoro,Pasadena Pines,Fullerton Flames,L,31,11,6,4,11,3
+2026-02-14,Luca Banks,Pasadena Pines,Fullerton Flames,L,27,13,5,2,13,7
+2026-02-14,Luca Delgado,Torrance Forge,Corona Crown,L,11,4,1,1,5,0
+2026-02-14,Luca Fontaine,Anaheim Blaze,Brea Bolts,W,29,22,9,0,15,5
+2026-02-14,Luca Nakamura,Long Beach Tide,Oxnard Orbit,L,28,11,4,5,9,2
+2026-02-14,Malik Fontaine,Oxnard Orbit,Long Beach Tide,W,19,17,4,0,13,4
+2026-02-14,Malik Lowry,Corona Crown,Torrance Forge,W,14,15,4,2,10,5
+2026-02-14,Malik Okoro,Pasadena Pines,Fullerton Flames,L,12,11,1,4,10,3
+2026-02-14,Marcus Dawson,Torrance Forge,Corona Crown,L,13,3,2,0,4,0
+2026-02-14,Marcus Delgado,Long Beach Tide,Oxnard Orbit,L,37,26,5,5,20,5
+2026-02-14,Marcus Nakamura,Fullerton Flames,Pasadena Pines,W,31,31,4,4,17,7
+2026-02-14,Mateo Abbott,Long Beach Tide,Oxnard Orbit,L,23,7,4,1,7,0
+2026-02-14,Mateo Brooks,Fullerton Flames,Pasadena Pines,W,13,10,3,6,5,0
+2026-02-14,Mateo Delgado,Oxnard Orbit,Long Beach Tide,W,29,32,4,5,24,4
+2026-02-14,Mateo Navarro,Torrance Forge,Corona Crown,L,24,24,2,3,21,1
+2026-02-14,Mateo Pruitt,Chino Chill,Irvine Comets,L,25,13,3,2,13,2
+2026-02-14,Mateo Ruiz,Torrance Forge,Corona Crown,L,15,9,2,0,6,2
+2026-02-14,Noah Merritt,Fullerton Flames,Pasadena Pines,W,12,9,3,1,5,1
+2026-02-14,Noah Whitaker,Brea Bolts,Anaheim Blaze,L,24,16,3,8,14,1
+2026-02-14,Nolan Banks,Torrance Forge,Corona Crown,L,25,13,6,2,11,3
+2026-02-14,Nolan Hale,Oxnard Orbit,Long Beach Tide,W,17,9,7,0,8,1
+2026-02-14,Omar Banks,Irvine Comets,Chino Chill,W,31,25,4,1,20,4
+2026-02-14,Rashad Ruiz,Fullerton Flames,Pasadena Pines,W,20,18,9,5,9,3
+2026-02-14,Rashad Tran,Long Beach Tide,Oxnard Orbit,L,32,26,7,2,25,7
+2026-02-14,Reggie Nakamura,Chino Chill,Irvine Comets,L,32,22,3,3,19,3
+2026-02-14,Reggie Pruitt,Oxnard Orbit,Long Beach Tide,W,26,15,6,2,12,2
+2026-02-14,Silas Beaumont,Anaheim Blaze,Brea Bolts,W,13,10,0,6,8,2
+2026-02-14,Silas Ellison,Brea Bolts,Anaheim Blaze,L,35,21,8,1,18,4
+2026-02-14,Silas Fontaine,Corona Crown,Torrance Forge,W,28,21,7,1,14,5
+2026-02-14,Silas Okonkwo,Corona Crown,Torrance Forge,W,10,0,2,1,2,0
+2026-02-14,Silas Whitaker,Fullerton Flames,Pasadena Pines,W,35,26,10,2,14,9
+2026-02-14,Trevor Hale,Pasadena Pines,Fullerton Flames,L,10,10,1,1,5,1
+2026-02-14,Trevor Rowe,Corona Crown,Torrance Forge,W,32,22,8,2,14,5
+2026-02-14,Tyrell Rowe,Brea Bolts,Anaheim Blaze,L,28,24,7,0,17,3
+2026-02-14,Xavier Okoro,Oxnard Orbit,Long Beach Tide,W,9,10,1,1,5,2
+2026-02-14,Xavier Pryor,Pasadena Pines,Fullerton Flames,L,33,26,4,5,26,5
+2026-02-14,Xavier Rowe,Irvine Comets,Chino Chill,W,14,11,0,2,10,1
+2026-02-17,Andre Beaumont,Long Beach Tide,Pasadena Pines,W,16,8,3,1,14,2
+2026-02-17,Andre Pruitt,Irvine Comets,Oxnard Orbit,W,27,18,6,2,12,6
+2026-02-17,Brandon Ibarra,Pasadena Pines,Long Beach Tide,L,6,5,0,0,2,0
+2026-02-17,Brandon Rowe,Oxnard Orbit,Irvine Comets,L,21,15,5,1,5,5
+2026-02-17,Caleb Hale,Chino Chill,Torrance Forge,L,12,15,1,4,6,0
+2026-02-17,Caleb Ibarra,Chino Chill,Torrance Forge,L,33,15,2,13,21,5
+2026-02-17,Caleb Mercer,Oxnard Orbit,Irvine Comets,L,31,24,4,3,17,3
+2026-02-17,Corey Fontaine,Brea Bolts,Corona Crown,W,15,7,3,0,4,0
+2026-02-17,Corey Hale,Pasadena Pines,Long Beach Tide,L,28,15,11,3,10,7
+2026-02-17,Corey Sutton,Corona Crown,Brea Bolts,L,25,8,0,2,13,1
+2026-02-17,Darius Abbott,Irvine Comets,Oxnard Orbit,W,36,35,7,3,24,5
+2026-02-17,Darius Delgado,Corona Crown,Brea Bolts,L,36,28,5,3,21,3
+2026-02-17,Darius Lowry,Irvine Comets,Oxnard Orbit,W,31,21,2,4,20,1
+2026-02-17,Darius Tran,Anaheim Blaze,Fullerton Flames,W,24,14,2,7,13,2
+2026-02-17,Devin Navarro,Anaheim Blaze,Fullerton Flames,W,29,23,7,3,13,4
+2026-02-17,Devin Pruitt,Chino Chill,Torrance Forge,L,28,23,5,3,11,3
+2026-02-17,Devin Rowe,Brea Bolts,Corona Crown,W,31,19,3,3,16,5
+2026-02-17,Dominic Okonkwo,Chino Chill,Torrance Forge,L,21,10,1,1,12,2
+2026-02-17,Dominic Pryor,Anaheim Blaze,Fullerton Flames,W,31,30,6,4,15,6
+2026-02-17,Dominic Rowe,Fullerton Flames,Anaheim Blaze,L,31,13,3,5,19,3
+2026-02-17,Dominic Sutton,Long Beach Tide,Pasadena Pines,W,29,14,5,6,12,4
+2026-02-17,Elijah Banks,Brea Bolts,Corona Crown,W,37,24,5,8,21,3
+2026-02-17,Elijah Nakamura,Irvine Comets,Oxnard Orbit,W,16,4,2,0,7,3
+2026-02-17,Elijah Sutton,Anaheim Blaze,Fullerton Flames,W,20,17,4,1,10,5
+2026-02-17,Everett Brooks,Chino Chill,Torrance Forge,L,29,19,1,2,19,2
+2026-02-17,Everett Fontaine,Corona Crown,Brea Bolts,L,26,18,2,6,16,1
+2026-02-17,Gideon Castillo,Fullerton Flames,Anaheim Blaze,L,28,15,2,1,11,2
+2026-02-17,Gideon Okonkwo,Long Beach Tide,Pasadena Pines,W,13,3,1,4,6,1
+2026-02-17,Gideon Vance,Brea Bolts,Corona Crown,W,16,11,2,1,6,0
+2026-02-17,Hector Abbott,Chino Chill,Torrance Forge,L,9,0,3,0,2,0
+2026-02-17,Hector Dawson,Long Beach Tide,Pasadena Pines,W,12,13,5,0,9,3
+2026-02-17,Hector Ellison,Torrance Forge,Chino Chill,W,30,21,4,1,16,3
+2026-02-17,Hector Lowry,Fullerton Flames,Anaheim Blaze,L,30,9,11,0,9,3
+2026-02-17,Hector Pruitt,Anaheim Blaze,Fullerton Flames,W,33,18,3,9,17,6
+2026-02-17,Isaiah Delgado,Irvine Comets,Oxnard Orbit,W,30,15,4,2,13,3
+2026-02-17,Isaiah Vance,Anaheim Blaze,Fullerton Flames,W,6,4,0,0,2,0
+2026-02-17,Jalen Delgado,Brea Bolts,Corona Crown,W,21,10,3,3,13,2
+2026-02-17,Jamal Ibarra,Corona Crown,Brea Bolts,L,15,9,1,4,8,3
+2026-02-17,Kendrick Merritt,Torrance Forge,Chino Chill,W,35,24,4,9,16,3
+2026-02-17,Kendrick Tran,Pasadena Pines,Long Beach Tide,L,30,16,1,2,16,2
+2026-02-17,Lamar Fontaine,Oxnard Orbit,Irvine Comets,L,28,12,0,3,13,2
+2026-02-17,Lamar Kimura,Irvine Comets,Oxnard Orbit,W,13,5,1,2,7,0
+2026-02-17,Lamar Merritt,Torrance Forge,Chino Chill,W,30,18,8,1,13,2
+2026-02-17,Lamar Okoro,Pasadena Pines,Long Beach Tide,L,27,13,5,2,12,2
+2026-02-17,Luca Banks,Pasadena Pines,Long Beach Tide,L,32,7,7,4,8,3
+2026-02-17,Luca Delgado,Torrance Forge,Chino Chill,W,5,8,2,0,3,3
+2026-02-17,Luca Fontaine,Anaheim Blaze,Fullerton Flames,W,27,19,8,0,11,5
+2026-02-17,Luca Nakamura,Long Beach Tide,Pasadena Pines,W,29,2,0,6,4,0
+2026-02-17,Malik Fontaine,Oxnard Orbit,Irvine Comets,L,13,6,3,1,6,2
+2026-02-17,Malik Lowry,Corona Crown,Brea Bolts,L,10,6,1,0,4,1
+2026-02-17,Malik Okoro,Pasadena Pines,Long Beach Tide,L,13,22,1,1,11,2
+2026-02-17,Marcus Dawson,Torrance Forge,Chino Chill,W,17,3,2,1,10,1
+2026-02-17,Marcus Delgado,Long Beach Tide,Pasadena Pines,W,31,21,2,3,14,2
+2026-02-17,Marcus Nakamura,Fullerton Flames,Anaheim Blaze,L,26,7,4,1,8,3
+2026-02-17,Mateo Abbott,Long Beach Tide,Pasadena Pines,W,30,19,4,2,15,4
+2026-02-17,Mateo Brooks,Fullerton Flames,Anaheim Blaze,L,12,0,0,0,4,0
+2026-02-17,Mateo Delgado,Oxnard Orbit,Irvine Comets,L,33,13,3,13,17,2
+2026-02-17,Mateo Navarro,Torrance Forge,Chino Chill,W,29,23,7,0,18,5
+2026-02-17,Mateo Pruitt,Chino Chill,Torrance Forge,L,27,9,2,2,7,3
+2026-02-17,Mateo Ruiz,Torrance Forge,Chino Chill,W,14,4,6,0,8,2
+2026-02-17,Noah Merritt,Fullerton Flames,Anaheim Blaze,L,13,4,3,1,4,0
+2026-02-17,Noah Whitaker,Brea Bolts,Corona Crown,W,36,14,4,1,11,2
+2026-02-17,Nolan Banks,Torrance Forge,Chino Chill,W,37,29,9,1,18,6
+2026-02-17,Nolan Hale,Oxnard Orbit,Irvine Comets,L,17,9,6,2,4,1
+2026-02-17,Omar Banks,Irvine Comets,Oxnard Orbit,W,34,15,1,6,12,1
+2026-02-17,Rashad Ruiz,Fullerton Flames,Anaheim Blaze,L,8,4,0,0,4,0
+2026-02-17,Rashad Tran,Long Beach Tide,Pasadena Pines,W,27,14,5,4,13,2
+2026-02-17,Reggie Nakamura,Chino Chill,Torrance Forge,L,31,14,3,3,15,1
+2026-02-17,Reggie Pruitt,Oxnard Orbit,Irvine Comets,L,28,15,6,1,13,4
+2026-02-17,Silas Beaumont,Anaheim Blaze,Fullerton Flames,W,16,9,2,6,10,1
+2026-02-17,Silas Ellison,Brea Bolts,Corona Crown,W,27,9,3,1,7,0
+2026-02-17,Silas Fontaine,Corona Crown,Brea Bolts,L,32,22,10,2,13,4
+2026-02-17,Silas Okonkwo,Corona Crown,Brea Bolts,L,19,7,4,2,6,1
+2026-02-17,Trevor Hale,Pasadena Pines,Long Beach Tide,L,8,5,2,0,2,3
+2026-02-17,Trevor Rowe,Corona Crown,Brea Bolts,L,29,8,3,4,7,0
+2026-02-17,Tyrell Rowe,Brea Bolts,Corona Crown,W,29,14,4,1,9,4
+2026-02-17,Xavier Okoro,Oxnard Orbit,Irvine Comets,L,16,0,3,2,4,0
+2026-02-17,Xavier Rowe,Irvine Comets,Oxnard Orbit,W,13,1,0,0,2,1
+2026-02-20,Andre Beaumont,Long Beach Tide,Irvine Comets,W,14,8,0,0,7,0
+2026-02-20,Andre Pruitt,Irvine Comets,Long Beach Tide,L,30,5,7,3,8,1
+2026-02-20,Brandon Ibarra,Pasadena Pines,Anaheim Blaze,W,22,21,3,3,14,4
+2026-02-20,Caleb Hale,Chino Chill,Brea Bolts,L,13,6,2,8,6,1
+2026-02-20,Caleb Ibarra,Chino Chill,Brea Bolts,L,30,17,1,6,14,1
+2026-02-20,Caleb Mercer,Oxnard Orbit,Torrance Forge,L,29,32,5,6,19,7
+2026-02-20,Corey Fontaine,Brea Bolts,Chino Chill,W,11,4,3,1,6,0
+2026-02-20,Corey Sutton,Corona Crown,Fullerton Flames,L,31,16,2,3,18,1
+2026-02-20,Darius Abbott,Irvine Comets,Long Beach Tide,L,29,20,5,8,19,0
+2026-02-20,Darius Delgado,Corona Crown,Fullerton Flames,L,30,19,4,4,21,7
+2026-02-20,Darius Lowry,Irvine Comets,Long Beach Tide,L,24,16,6,4,14,4
+2026-02-20,Darius Tran,Anaheim Blaze,Pasadena Pines,L,30,29,5,4,17,4
+2026-02-20,Devin Navarro,Anaheim Blaze,Pasadena Pines,L,31,30,5,1,23,6
+2026-02-20,Devin Pruitt,Chino Chill,Brea Bolts,L,23,6,2,1,5,3
+2026-02-20,Devin Rowe,Brea Bolts,Chino Chill,W,34,20,8,1,13,5
+2026-02-20,Dominic Okonkwo,Chino Chill,Brea Bolts,L,21,7,2,4,7,0
+2026-02-20,Dominic Pryor,Anaheim Blaze,Pasadena Pines,L,35,20,4,5,17,6
+2026-02-20,Dominic Rowe,Fullerton Flames,Corona Crown,W,31,17,6,9,12,6
+2026-02-20,Dominic Sutton,Long Beach Tide,Irvine Comets,W,30,21,12,2,13,3
+2026-02-20,Elijah Banks,Brea Bolts,Chino Chill,W,24,13,2,2,11,0
+2026-02-20,Elijah Nakamura,Irvine Comets,Long Beach Tide,L,10,4,2,1,2,0
+2026-02-20,Elijah Sutton,Anaheim Blaze,Pasadena Pines,L,16,4,1,1,5,4
+2026-02-20,Everett Brooks,Chino Chill,Brea Bolts,L,29,25,2,6,16,3
+2026-02-20,Everett Fontaine,Corona Crown,Fullerton Flames,L,36,12,3,11,12,1
+2026-02-20,Gideon Castillo,Fullerton Flames,Corona Crown,W,36,31,1,7,22,5
+2026-02-20,Gideon Okonkwo,Long Beach Tide,Irvine Comets,W,14,14,2,3,9,3
+2026-02-20,Gideon Vance,Brea Bolts,Chino Chill,W,6,5,1,0,4,3
+2026-02-20,Hector Abbott,Chino Chill,Brea Bolts,L,17,11,5,2,7,3
+2026-02-20,Hector Dawson,Long Beach Tide,Irvine Comets,W,18,9,7,2,11,4
+2026-02-20,Hector Ellison,Torrance Forge,Oxnard Orbit,W,27,31,9,1,15,5
+2026-02-20,Hector Lowry,Fullerton Flames,Corona Crown,W,31,8,6,2,12,3
+2026-02-20,Hector Pruitt,Anaheim Blaze,Pasadena Pines,L,29,17,3,6,18,3
+2026-02-20,Isaiah Delgado,Irvine Comets,Long Beach Tide,L,32,27,9,3,18,9
+2026-02-20,Jalen Delgado,Brea Bolts,Chino Chill,W,12,11,2,1,11,2
+2026-02-20,Jamal Ibarra,Corona Crown,Fullerton Flames,L,11,2,1,4,4,0
+2026-02-20,Kendrick Merritt,Torrance Forge,Oxnard Orbit,W,27,20,5,5,15,2
+2026-02-20,Kendrick Tran,Pasadena Pines,Anaheim Blaze,W,29,14,5,2,15,3
+2026-02-20,Lamar Fontaine,Oxnard Orbit,Torrance Forge,L,30,13,3,1,10,2
+2026-02-20,Lamar Kimura,Irvine Comets,Long Beach Tide,L,21,10,1,1,9,2
+2026-02-20,Lamar Merritt,Torrance Forge,Oxnard Orbit,W,32,28,7,2,25,6
+2026-02-20,Lamar Okoro,Pasadena Pines,Anaheim Blaze,W,30,33,2,1,23,10
+2026-02-20,Luca Banks,Pasadena Pines,Anaheim Blaze,W,26,16,1,5,13,4
+2026-02-20,Luca Delgado,Torrance Forge,Oxnard Orbit,W,13,15,0,0,8,3
+2026-02-20,Luca Fontaine,Anaheim Blaze,Pasadena Pines,L,27,11,7,3,9,5
+2026-02-20,Luca Nakamura,Long Beach Tide,Irvine Comets,W,29,21,4,9,17,3
+2026-02-20,Malik Fontaine,Oxnard Orbit,Torrance Forge,L,15,10,2,1,12,3
+2026-02-20,Malik Lowry,Corona Crown,Fullerton Flames,L,9,0,1,1,3,1
+2026-02-20,Malik Okoro,Pasadena Pines,Anaheim Blaze,W,16,5,2,3,6,0
+2026-02-20,Marcus Dawson,Torrance Forge,Oxnard Orbit,W,21,9,2,2,10,2
+2026-02-20,Marcus Delgado,Long Beach Tide,Irvine Comets,W,29,9,3,3,10,3
+2026-02-20,Marcus Nakamura,Fullerton Flames,Corona Crown,W,32,15,7,1,14,1
+2026-02-20,Mateo Abbott,Long Beach Tide,Irvine Comets,W,31,20,5,0,15,6
+2026-02-20,Mateo Brooks,Fullerton Flames,Corona Crown,W,16,15,2,7,10,2
+2026-02-20,Mateo Delgado,Oxnard Orbit,Torrance Forge,L,25,13,1,9,15,1
+2026-02-20,Mateo Navarro,Torrance Forge,Oxnard Orbit,W,29,21,5,2,18,2
+2026-02-20,Mateo Pruitt,Chino Chill,Brea Bolts,L,26,9,4,2,11,6
+2026-02-20,Mateo Ruiz,Torrance Forge,Oxnard Orbit,W,12,10,2,1,7,3
+2026-02-20,Noah Merritt,Fullerton Flames,Corona Crown,W,14,5,6,2,4,1
+2026-02-20,Noah Whitaker,Brea Bolts,Chino Chill,W,29,23,3,6,16,1
+2026-02-20,Nolan Banks,Torrance Forge,Oxnard Orbit,W,29,20,7,0,11,2
+2026-02-20,Nolan Hale,Oxnard Orbit,Torrance Forge,L,12,3,6,1,2,2
+2026-02-20,Omar Banks,Irvine Comets,Long Beach Tide,L,22,13,4,4,11,4
+2026-02-20,Rashad Ruiz,Fullerton Flames,Corona Crown,W,10,8,0,0,5,1
+2026-02-20,Rashad Tran,Long Beach Tide,Irvine Comets,W,31,23,8,2,16,4
+2026-02-20,Reggie Nakamura,Chino Chill,Brea Bolts,L,29,17,2,5,17,3
+2026-02-20,Reggie Pruitt,Oxnard Orbit,Torrance Forge,L,34,15,5,2,9,3
+2026-02-20,Silas Beaumont,Anaheim Blaze,Pasadena Pines,L,14,5,2,2,5,2
+2026-02-20,Silas Ellison,Brea Bolts,Chino Chill,W,29,14,4,1,15,4
+2026-02-20,Silas Okonkwo,Corona Crown,Fullerton Flames,L,17,11,5,2,6,3
+2026-02-20,Silas Whitaker,Fullerton Flames,Corona Crown,W,31,24,7,2,15,8
+2026-02-20,Trevor Hale,Pasadena Pines,Anaheim Blaze,W,14,8,1,1,5,0
+2026-02-20,Trevor Rowe,Corona Crown,Fullerton Flames,L,24,12,2,2,12,0
+2026-02-20,Tyrell Rowe,Brea Bolts,Chino Chill,W,27,13,10,4,12,3
+2026-02-20,Xavier Okoro,Oxnard Orbit,Torrance Forge,L,5,0,0,2,2,0
+2026-02-20,Xavier Pryor,Pasadena Pines,Anaheim Blaze,W,26,26,0,2,21,5
+2026-02-20,Xavier Rowe,Irvine Comets,Long Beach Tide,L,10,3,1,3,3,0
+2026-02-23,Andre Beaumont,Long Beach Tide,Anaheim Blaze,W,19,9,4,2,7,1
+2026-02-23,Andre Pruitt,Irvine Comets,Torrance Forge,L,29,28,6,3,18,7
+2026-02-23,Brandon Ibarra,Pasadena Pines,Corona Crown,L,8,12,2,1,6,1
+2026-02-23,Brandon Rowe,Oxnard Orbit,Brea Bolts,L,32,12,12,0,6,2
+2026-02-23,Caleb Hale,Chino Chill,Fullerton Flames,L,8,2,0,3,4,0
+2026-02-23,Caleb Ibarra,Chino Chill,Fullerton Flames,L,30,14,1,9,11,2
+2026-02-23,Caleb Mercer,Oxnard Orbit,Brea Bolts,L,36,27,6,4,21,5
+2026-02-23,Corey Fontaine,Brea Bolts,Oxnard Orbit,W,10,12,2,1,9,2
+2026-02-23,Corey Hale,Pasadena Pines,Corona Crown,L,35,29,12,4,19,8
+2026-02-23,Corey Sutton,Corona Crown,Pasadena Pines,W,29,12,4,1,13,4
+2026-02-23,Darius Abbott,Irvine Comets,Torrance Forge,L,30,30,6,2,19,5
+2026-02-23,Darius Delgado,Corona Crown,Pasadena Pines,W,28,33,5,2,24,3
+2026-02-23,Darius Lowry,Irvine Comets,Torrance Forge,L,36,18,2,2,18,7
+2026-02-23,Darius Tran,Anaheim Blaze,Long Beach Tide,L,33,22,5,5,17,3
+2026-02-23,Devin Navarro,Anaheim Blaze,Long Beach Tide,L,35,8,5,2,16,6
+2026-02-23,Devin Pruitt,Chino Chill,Fullerton Flames,L,28,24,9,1,15,6
+2026-02-23,Devin Rowe,Brea Bolts,Oxnard Orbit,W,31,29,10,0,17,5
+2026-02-23,Dominic Okonkwo,Chino Chill,Fullerton Flames,L,16,4,4,2,4,0
+2026-02-23,Dominic Pryor,Anaheim Blaze,Long Beach Tide,L,28,15,3,3,10,3
+2026-02-23,Dominic Rowe,Fullerton Flames,Chino Chill,W,29,30,3,7,18,10
+2026-02-23,Dominic Sutton,Long Beach Tide,Anaheim Blaze,W,33,16,14,0,20,3
+2026-02-23,Elijah Banks,Brea Bolts,Oxnard Orbit,W,33,38,1,4,24,7
+2026-02-23,Elijah Nakamura,Irvine Comets,Torrance Forge,L,10,4,2,1,4,0
+2026-02-23,Elijah Sutton,Anaheim Blaze,Long Beach Tide,L,18,7,6,1,5,1
+2026-02-23,Everett Fontaine,Corona Crown,Pasadena Pines,W,33,25,3,5,23,3
+2026-02-23,Gideon Castillo,Fullerton Flames,Chino Chill,W,24,36,1,2,19,5
+2026-02-23,Gideon Okonkwo,Long Beach Tide,Anaheim Blaze,W,7,5,1,0,3,0
+2026-02-23,Gideon Vance,Brea Bolts,Oxnard Orbit,W,13,6,1,2,5,1
+2026-02-23,Hector Abbott,Chino Chill,Fullerton Flames,L,14,4,4,3,3,0
+2026-02-23,Hector Dawson,Long Beach Tide,Anaheim Blaze,W,8,2,1,0,1,1
+2026-02-23,Hector Ellison,Torrance Forge,Irvine Comets,W,29,16,6,7,15,6
+2026-02-23,Hector Lowry,Fullerton Flames,Chino Chill,W,26,14,3,3,12,4
+2026-02-23,Hector Pruitt,Anaheim Blaze,Long Beach Tide,L,35,16,4,6,15,3
+2026-02-23,Isaiah Delgado,Irvine Comets,Torrance Forge,L,34,22,5,1,20,5
+2026-02-23,Isaiah Vance,Anaheim Blaze,Long Beach Tide,L,16,11,4,2,6,3
+2026-02-23,Jalen Delgado,Brea Bolts,Oxnard Orbit,W,19,17,1,3,12,3
+2026-02-23,Jamal Ibarra,Corona Crown,Pasadena Pines,W,8,11,1,6,7,3
+2026-02-23,Kendrick Merritt,Torrance Forge,Irvine Comets,W,34,19,4,8,16,7
+2026-02-23,Kendrick Tran,Pasadena Pines,Corona Crown,L,27,14,4,2,15,3
+2026-02-23,Lamar Fontaine,Oxnard Orbit,Brea Bolts,L,35,5,4,4,12,1
+2026-02-23,Lamar Kimura,Irvine Comets,Torrance Forge,L,14,11,2,0,11,1
+2026-02-23,Lamar Merritt,Torrance Forge,Irvine Comets,W,36,33,6,2,27,4
+2026-02-23,Luca Banks,Pasadena Pines,Corona Crown,L,22,15,3,3,11,4
+2026-02-23,Luca Delgado,Torrance Forge,Irvine Comets,W,16,9,1,2,11,2
+2026-02-23,Luca Nakamura,Long Beach Tide,Anaheim Blaze,W,23,7,2,6,14,3
+2026-02-23,Malik Fontaine,Oxnard Orbit,Brea Bolts,L,20,23,2,1,17,8
+2026-02-23,Malik Lowry,Corona Crown,Pasadena Pines,W,17,17,4,3,10,5
+2026-02-23,Malik Okoro,Pasadena Pines,Corona Crown,L,19,7,2,5,10,2
+2026-02-23,Marcus Dawson,Torrance Forge,Irvine Comets,W,19,22,2,1,15,3
+2026-02-23,Marcus Delgado,Long Beach Tide,Anaheim Blaze,W,32,21,2,2,19,5
+2026-02-23,Marcus Nakamura,Fullerton Flames,Chino Chill,W,25,8,5,3,6,1
+2026-02-23,Mateo Abbott,Long Beach Tide,Anaheim Blaze,W,31,12,8,2,14,0
+2026-02-23,Mateo Brooks,Fullerton Flames,Chino Chill,W,19,10,2,5,8,1
+2026-02-23,Mateo Delgado,Oxnard Orbit,Brea Bolts,L,24,13,3,4,16,4
+2026-02-23,Mateo Navarro,Torrance Forge,Irvine Comets,W,23,18,2,6,15,4
+2026-02-23,Mateo Pruitt,Chino Chill,Fullerton Flames,L,31,22,10,3,15,2
+2026-02-23,Mateo Ruiz,Torrance Forge,Irvine Comets,W,8,11,4,0,5,1
+2026-02-23,Noah Merritt,Fullerton Flames,Chino Chill,W,15,5,3,0,6,2
+2026-02-23,Noah Whitaker,Brea Bolts,Oxnard Orbit,W,30,14,4,4,12,3
+2026-02-23,Nolan Banks,Torrance Forge,Irvine Comets,W,34,15,7,4,8,2
+2026-02-23,Omar Banks,Irvine Comets,Torrance Forge,L,29,22,0,5,18,4
+2026-02-23,Rashad Ruiz,Fullerton Flames,Chino Chill,W,13,5,1,2,7,1
+2026-02-23,Rashad Tran,Long Beach Tide,Anaheim Blaze,W,34,30,7,5,22,5
+2026-02-23,Reggie Nakamura,Chino Chill,Fullerton Flames,L,29,16,3,4,12,4
+2026-02-23,Reggie Pruitt,Oxnard Orbit,Brea Bolts,L,31,27,10,5,15,3
+2026-02-23,Silas Beaumont,Anaheim Blaze,Long Beach Tide,L,12,5,2,1,4,0
+2026-02-23,Silas Ellison,Brea Bolts,Oxnard Orbit,W,33,14,7,8,17,6
+2026-02-23,Silas Fontaine,Corona Crown,Pasadena Pines,W,35,11,11,2,13,4
+2026-02-23,Silas Okonkwo,Corona Crown,Pasadena Pines,W,14,7,3,1,5,1
+2026-02-23,Silas Whitaker,Fullerton Flames,Chino Chill,W,33,21,3,1,11,5
+2026-02-23,Trevor Hale,Pasadena Pines,Corona Crown,L,14,3,6,1,3,2
+2026-02-23,Trevor Rowe,Corona Crown,Pasadena Pines,W,25,16,1,1,13,2
+2026-02-23,Tyrell Rowe,Brea Bolts,Oxnard Orbit,W,34,17,13,6,15,5
+2026-02-23,Xavier Okoro,Oxnard Orbit,Brea Bolts,L,16,10,2,1,7,4
+2026-02-23,Xavier Pryor,Pasadena Pines,Corona Crown,L,39,29,3,4,28,6
+2026-02-26,Andre Beaumont,Long Beach Tide,Torrance Forge,W,18,4,3,0,10,2
+2026-02-26,Andre Pruitt,Irvine Comets,Brea Bolts,W,24,9,4,0,11,3
+2026-02-26,Brandon Ibarra,Pasadena Pines,Chino Chill,W,13,12,2,2,6,5
+2026-02-26,Brandon Rowe,Oxnard Orbit,Fullerton Flames,W,29,16,8,1,10,2
+2026-02-26,Caleb Hale,Chino Chill,Pasadena Pines,L,12,5,2,2,6,0
+2026-02-26,Caleb Ibarra,Chino Chill,Pasadena Pines,L,33,10,0,11,14,1
+2026-02-26,Caleb Mercer,Oxnard Orbit,Fullerton Flames,W,29,32,2,8,22,7
+2026-02-26,Corey Fontaine,Brea Bolts,Irvine Comets,L,16,11,3,0,5,3
+2026-02-26,Corey Hale,Pasadena Pines,Chino Chill,W,28,29,10,3,19,6
+2026-02-26,Corey Sutton,Corona Crown,Anaheim Blaze,W,37,36,5,0,26,4
+2026-02-26,Darius Abbott,Irvine Comets,Brea Bolts,W,34,16,5,3,13,4
+2026-02-26,Darius Delgado,Corona Crown,Anaheim Blaze,W,32,17,10,1,12,3
+2026-02-26,Darius Lowry,Irvine Comets,Brea Bolts,W,31,12,3,2,12,5
+2026-02-26,Devin Navarro,Anaheim Blaze,Corona Crown,L,31,29,5,7,24,9
+2026-02-26,Devin Pruitt,Chino Chill,Pasadena Pines,L,34,19,5,4,15,4
+2026-02-26,Devin Rowe,Brea Bolts,Irvine Comets,L,26,18,5,0,19,6
+2026-02-26,Dominic Okonkwo,Chino Chill,Pasadena Pines,L,15,7,2,1,6,2
+2026-02-26,Dominic Pryor,Anaheim Blaze,Corona Crown,L,28,26,0,2,16,4
+2026-02-26,Dominic Rowe,Fullerton Flames,Oxnard Orbit,L,30,13,3,4,11,2
+2026-02-26,Dominic Sutton,Long Beach Tide,Torrance Forge,W,28,17,4,0,12,4
+2026-02-26,Elijah Nakamura,Irvine Comets,Brea Bolts,W,18,15,8,1,11,4
+2026-02-26,Elijah Sutton,Anaheim Blaze,Corona Crown,L,14,7,5,0,5,3
+2026-02-26,Everett Brooks,Chino Chill,Pasadena Pines,L,27,19,2,5,21,3
+2026-02-26,Everett Fontaine,Corona Crown,Anaheim Blaze,W,29,28,3,7,19,5
+2026-02-26,Gideon Castillo,Fullerton Flames,Oxnard Orbit,L,24,16,3,3,22,2
+2026-02-26,Gideon Okonkwo,Long Beach Tide,Torrance Forge,W,15,4,1,2,7,2
+2026-02-26,Gideon Vance,Brea Bolts,Irvine Comets,L,17,12,5,0,10,0
+2026-02-26,Hector Abbott,Chino Chill,Pasadena Pines,L,18,10,2,0,5,2
+2026-02-26,Hector Dawson,Long Beach Tide,Torrance Forge,W,14,9,5,1,9,1
+2026-02-26,Hector Ellison,Torrance Forge,Long Beach Tide,L,35,21,7,0,15,2
+2026-02-26,Hector Lowry,Fullerton Flames,Oxnard Orbit,L,33,24,5,1,18,4
+2026-02-26,Hector Pruitt,Anaheim Blaze,Corona Crown,L,29,13,3,2,16,6
+2026-02-26,Isaiah Delgado,Irvine Comets,Brea Bolts,W,30,11,5,1,10,4
+2026-02-26,Jamal Ibarra,Corona Crown,Anaheim Blaze,W,12,16,1,0,7,4
+2026-02-26,Kendrick Merritt,Torrance Forge,Long Beach Tide,L,29,7,3,10,17,6
+2026-02-26,Kendrick Tran,Pasadena Pines,Chino Chill,W,26,6,2,0,12,5
+2026-02-26,Lamar Fontaine,Oxnard Orbit,Fullerton Flames,W,29,15,3,5,14,0
+2026-02-26,Lamar Kimura,Irvine Comets,Brea Bolts,W,8,4,2,1,4,0
+2026-02-26,Lamar Merritt,Torrance Forge,Long Beach Tide,L,26,25,3,0,21,2
+2026-02-26,Lamar Okoro,Pasadena Pines,Chino Chill,W,30,10,9,3,16,0
+2026-02-26,Luca Banks,Pasadena Pines,Chino Chill,W,33,21,1,4,17,6
+2026-02-26,Luca Delgado,Torrance Forge,Long Beach Tide,L,15,11,1,2,9,2
+2026-02-26,Luca Fontaine,Anaheim Blaze,Corona Crown,L,33,28,8,1,20,5
+2026-02-26,Luca Nakamura,Long Beach Tide,Torrance Forge,W,32,25,2,8,18,6
+2026-02-26,Malik Fontaine,Oxnard Orbit,Fullerton Flames,W,15,6,3,2,7,3
+2026-02-26,Malik Lowry,Corona Crown,Anaheim Blaze,W,11,10,4,7,4,1
+2026-02-26,Malik Okoro,Pasadena Pines,Chino Chill,W,11,7,1,2,3,0
+2026-02-26,Marcus Delgado,Long Beach Tide,Torrance Forge,W,30,21,6,3,20,6
+2026-02-26,Marcus Nakamura,Fullerton Flames,Oxnard Orbit,L,26,21,8,2,18,2
+2026-02-26,Mateo Brooks,Fullerton Flames,Oxnard Orbit,L,22,7,0,3,9,1
+2026-02-26,Mateo Delgado,Oxnard Orbit,Fullerton Flames,W,31,33,3,6,22,7
+2026-02-26,Mateo Navarro,Torrance Forge,Long Beach Tide,L,28,14,2,2,13,8
+2026-02-26,Mateo Pruitt,Chino Chill,Pasadena Pines,L,26,13,5,1,15,2
+2026-02-26,Mateo Ruiz,Torrance Forge,Long Beach Tide,L,14,3,5,1,4,1
+2026-02-26,Noah Merritt,Fullerton Flames,Oxnard Orbit,L,16,6,3,1,5,0
+2026-02-26,Noah Whitaker,Brea Bolts,Irvine Comets,L,31,8,4,7,12,2
+2026-02-26,Nolan Banks,Torrance Forge,Long Beach Tide,L,29,12,4,2,8,0
+2026-02-26,Nolan Hale,Oxnard Orbit,Fullerton Flames,W,15,4,5,1,4,0
+2026-02-26,Omar Banks,Irvine Comets,Brea Bolts,W,30,28,6,7,19,7
+2026-02-26,Rashad Ruiz,Fullerton Flames,Oxnard Orbit,L,23,5,4,1,7,2
+2026-02-26,Rashad Tran,Long Beach Tide,Torrance Forge,W,30,17,3,3,12,2
+2026-02-26,Reggie Pruitt,Oxnard Orbit,Fullerton Flames,W,31,14,4,2,13,2
+2026-02-26,Silas Beaumont,Anaheim Blaze,Corona Crown,L,17,12,2,1,8,2
+2026-02-26,Silas Ellison,Brea Bolts,Irvine Comets,L,30,12,4,2,15,3
+2026-02-26,Silas Fontaine,Corona Crown,Anaheim Blaze,W,36,23,17,0,14,4
+2026-02-26,Silas Okonkwo,Corona Crown,Anaheim Blaze,W,10,9,1,0,4,3
+2026-02-26,Silas Whitaker,Fullerton Flames,Oxnard Orbit,L,25,10,5,3,6,2
+2026-02-26,Trevor Hale,Pasadena Pines,Chino Chill,W,11,2,3,2,2,0
+2026-02-26,Trevor Rowe,Corona Crown,Anaheim Blaze,W,33,12,7,1,8,4
+2026-02-26,Tyrell Rowe,Brea Bolts,Irvine Comets,L,33,20,6,0,14,5
+2026-02-26,Xavier Okoro,Oxnard Orbit,Fullerton Flames,W,12,7,1,1,6,2
+2026-02-26,Xavier Pryor,Pasadena Pines,Chino Chill,W,23,8,1,4,11,5
+2026-02-26,Xavier Rowe,Irvine Comets,Brea Bolts,W,19,13,2,3,10,0
